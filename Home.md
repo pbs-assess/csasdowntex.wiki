@@ -3,10 +3,14 @@
 How do I include a citation or figure reference or r object value in a figure or table caption?
 
 ```
-x <- 99
-(ref:my-caption) `r x`. (Appendix \@ref(app:spatial-modeling)) [@viridis2018].
+    ```{r chunk1}
+    x <- 7
+    ```
+    (ref:my-caption) A figure caption. See Appendix \@ref(app:my-appendix)). x has 
+    the value `r x`. See @viridis2018.
 
-```{r my-figure, fig.cap="(ref:my-caption)"}
+    ```{r my-figure, fig.cap="(ref:my-caption)"}
     plot(1)
+    ```
 
 ```
