@@ -10,3 +10,5 @@ When R reads in a CSV file, anything that is not strictly numeric will be read i
 
 ### dealing with NAs
 
+### table footnotes
+
