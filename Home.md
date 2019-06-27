@@ -35,3 +35,24 @@ header-includes:
   - \usepackage{threeparttablex}
   - \usepackage{caption}
 ```
+
+# Notes
+
+1. Knitr chunk names can only have numbers, letters, and dashes. Underscores are not permitted and will cause major problems in rendering with `bookdown`. Errors will look something like this:
+
+```
+! Misplaced \noalign.
+\toprule ->\noalign 
+                    {\ifnum 0=`}\fi \@aboverulesep =\abovetopsep \global \@b...
+l.125 ...able is broken\}\textbackslash{} \toprule
+                                                   x \& y \& z\textbackslash...
+
+Error: Failed to compile resdoc.tex. See https://yihui.name/tinytex/r/#debugging for debugging tips. See resdoc.log for more info.
+Execution halted
+```
+
+And the resulting `TeX` file will have code that looks similar to this with many `\textbackslash{}` commands peppered through it:
+
+```latex
+\textbackslash{}begin\{longtable\}\{rrr\} \textbackslash{}caption\{(\#tab:broken\_table)XX - This table is broken\}\textbackslash{} \toprule x \& y \& z\textbackslash{} \midrule 1 \& 5 \& 9\textbackslash{} 2 \& 6 \& 10\textbackslash{} 3 \& 7 \& 11\textbackslash{} 4 \& 8 \& 12\textbackslash{} \bottomrule \textbackslash{}end\{longtable\}
+```
