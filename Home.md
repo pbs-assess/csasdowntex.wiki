@@ -38,7 +38,21 @@ header-includes:
 
 # Notes
 
-1. Knitr chunk names can only have numbers, letters, and dashes. Underscores are not permitted and will cause major problems in rendering with `bookdown`. Errors will look something like this:
+1. Knitr chunk names can only have numbers, letters, and dashes. Underscores are not permitted and will cause major problems in rendering with `bookdown`. Here is an example of a bad chunk:
+
+````
+```{r bad_chunkname, results = "asis"}
+    d <- data.frame(x = c(1,2,3,4),
+                    y = c(5,6,7,8),
+                    z = c(9,10,11,12))
+    csasdown::csas_table(d,
+                         format = "latex",
+                         font_size = 8,
+                         caption = "XX - This table is broken")
+```
+````
+
+The error for this was:
 
 ```
 ! Misplaced \noalign.
@@ -51,7 +65,7 @@ Error: Failed to compile resdoc.tex. See https://yihui.name/tinytex/r/#debugging
 Execution halted
 ```
 
-And the resulting `TeX` file will have code that looks similar to this with many `\textbackslash{}` commands peppered through it:
+And the resulting `TeX` file had broken code for the table with many `\textbackslash{}` commands peppered through it:
 
 ```latex
 \textbackslash{}begin\{longtable\}\{rrr\} \textbackslash{}caption\{(\#tab:broken\_table)XX - This table is broken\}\textbackslash{} \toprule x \& y \& z\textbackslash{} \midrule 1 \& 5 \& 9\textbackslash{} 2 \& 6 \& 10\textbackslash{} 3 \& 7 \& 11\textbackslash{} 4 \& 8 \& 12\textbackslash{} \bottomrule \textbackslash{}end\{longtable\}
