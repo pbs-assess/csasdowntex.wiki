@@ -67,7 +67,6 @@ french <- rmarkdown::metadata$output$`csasdown::sr_pdf`$french
 3. If writing the document in French, you can change the decimal point to a comma for all numeric values in the project using the following in the setup chunk:
 
 ```
-french <- TRUE
 if(french){
   options(OutDec =  ",")
 }
