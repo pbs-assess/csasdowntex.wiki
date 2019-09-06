@@ -35,7 +35,7 @@ header-includes:
   - \usepackage{threeparttablex}
   - \usepackage{caption}
 ```
-3. **I have added appendices after the bibliography, but they are appearing in the document before the bibliography. How do I fix this?**
+3. **I have added appendices after the bibliography, but they are appearing in the document before the bibliography. How do I make the bibliography appear before the appendices?**
 
 Add the following line where you want the bibliography to be placed:
 ```
