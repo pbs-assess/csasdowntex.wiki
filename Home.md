@@ -50,17 +50,6 @@ config <- bookdown:::load_config()
 rmarkdown::metadata
 ```
 
-
-
-3. If writing the document in French, you can change the decimal point to a comma for all numeric values in the project using the following in the setup chunk:
-
-```
-french <- TRUE
-if(french){
-  options(OutDec =  ",")
-}
-```
-
 For example if creating a CSAS SR document, the following YAML metadata will be in index.Rmd:
 
 ```
@@ -74,6 +63,16 @@ In the setup R chunk, the following line of code would set up the language for R
 ```
 french <- rmarkdown::metadata$output$`csasdown::sr_pdf`$french
 ```
+
+3. If writing the document in French, you can change the decimal point to a comma for all numeric values in the project using the following in the setup chunk:
+
+```
+french <- TRUE
+if(french){
+  options(OutDec =  ",")
+}
+```
+
 4. Knitr chunk names can only have numbers, letters, and dashes. Underscores are not permitted and will cause major problems in rendering with `bookdown`. Here is an example of a bad chunk:
 
 ````
