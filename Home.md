@@ -38,7 +38,19 @@ header-includes:
 
 # Notes
 
-1. Knitr chunk names can only have numbers, letters, and dashes. Underscores are not permitted and will cause major problems in rendering with `bookdown`. Here is an example of a bad chunk:
+1. To see the variables declared in `_bookdown.yml`, you can do the following from any R chunk within the project:
+
+```
+config <- bookdown:::load_config()
+```
+
+2. To access the YAML metadata located at the beginning of `index.Rmd`, you can look at the following list from any R chunk within the project:
+
+```
+rmarkdown::metadata
+```
+
+3. Knitr chunk names can only have numbers, letters, and dashes. Underscores are not permitted and will cause major problems in rendering with `bookdown`. Here is an example of a bad chunk:
 
 ````
 ```{r bad_chunkname, results = "asis"}
