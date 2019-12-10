@@ -20,7 +20,7 @@ csasdown::draft("techreport", create_dir = TRUE)
 ```
 Open index.Rmd, knit it, check the output. Iterate on the above if necessary.
 
-6. Do the same thing to the French .tex and .sty files you edited above.
+6. Do the same thing to the French .tex and .sty files you edited above. Note that both languages share a common `skeleton.Rmd` file.
 
 1. Switch your working directory back to the main package directory if needed. Run the unit tests and/or package check. `devtools::test()` or `devtools::check()`.
 
