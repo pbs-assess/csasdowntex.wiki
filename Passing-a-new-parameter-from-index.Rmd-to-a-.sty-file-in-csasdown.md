@@ -10,7 +10,7 @@ Note that you need to do this in the R package and reload the package for your c
 
 1. Open `csasdown/inst/csas-tex/tech-report.tex`. Create a new TeX command that grabs the YAML argument. Name it something reasonable following the format you see for other parameters. In this case, `\newcommand{\trISBN}{$isbn$}`. Note that in order to refer to your .Rmd YAML parameter, you need to surround it in `$$`.
 
-1. Open `csasdown/inst/csas-style/tech-report.sty`. Add the TeX command where he wanted to appear. In this case, `Cat. No. Fs97-6/\trReportNum{}E-PDF \quad ISSN 1488-5379` becomes `Cat. No. Fs97-6/\trReportNum{}E-PDF \quad ISBN \trISBN{} \quad ISSN 1488-5379`.
+1. Open `csasdown/inst/csas-style/tech-report.sty`. Add the TeX command where you want it to appear. In this case, `Cat. No. Fs97-6/\trReportNum{}E-PDF \quad ISSN 1488-5379` becomes `Cat. No. Fs97-6/\trReportNum{}E-PDF \quad ISBN \trISBN{} \quad ISSN 1488-5379`.
 
 1. Test that it works:
 ```r
