@@ -1,4 +1,8 @@
-This is a quick set of notes for how to add a new parameter that needs to be passed from the main index.Rmd file through the .tex and into the .sty file. For example, to fix [this issue](https://github.com/pbs-assess/csasdown/issues/101). These instructions will correspond to Technical Reports, but the same instructions apply to Science Responses or Research Documents. Note that you need to do this in the R package and reload the package for your changes to take effect. Every time a document is built, the package .sty file overwrites your local .sty file. Therefore, edit the package and make a pull request so that others can benefit from your changes.
+This is a quick set of notes for how to add a new parameter that needs to be passed from the main index.Rmd file through the .tex and into the .sty file. For example, to fix [this issue](https://github.com/pbs-assess/csasdown/issues/101). 
+
+These instructions will correspond to Technical Reports, but the same instructions apply to Science Responses or Research Documents (replacing `techreport` or `tech-report` with `res-doc` or `sr`). 
+
+Note that you need to do this in the R package and reload the package for your changes to take effect. Every time a document is built, the package .sty file overwrites your local .sty file. Therefore, edit the package and make a pull request so that others can benefit from your changes.
 
 1. Open `csasdown/inst/rmarkdown/templates/techreport/skeleton/skeleton.Rmd`. Note that this file is what ultimately gets turned into an `index.Rmd` file when someone creates a new draft.
 
