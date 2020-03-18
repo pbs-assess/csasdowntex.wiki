@@ -112,3 +112,5 @@ And the resulting `TeX` file had broken code for the table with many `\textbacks
 ```latex
 \textbackslash{}begin\{longtable\}\{rrr\} \textbackslash{}caption\{(\#tab:broken\_table)XX - This table is broken\}\textbackslash{} \toprule x \& y \& z\textbackslash{} \midrule 1 \& 5 \& 9\textbackslash{} 2 \& 6 \& 10\textbackslash{} 3 \& 7 \& 11\textbackslash{} 4 \& 8 \& 12\textbackslash{} \bottomrule \textbackslash{}end\{longtable\}
 ```
+
+Do not include spaces or `~` in any folders in the path to your document. LaTeX doesn't play nicely with them.
