@@ -42,6 +42,8 @@ Add the following line where you want the bibliography to be placed:
 <div id="refs"></div>
 ```
 
+4. When I click on links in the PDF (e.g. figures or citations) they don't take me to the appropriate figure or reference. How do I fix that? Try running `tinytex::tlmgr_install("hyperref")`.
+
 # Notes
 
 1. To see the variables declared in `_bookdown.yml`, you can do the following from any R chunk within the project:
