@@ -114,3 +114,22 @@ And the resulting `TeX` file had broken code for the table with many `\textbacks
 ```
 
 5. Do not include spaces or `~` in any folders in the path to your document. LaTeX doesn't play nicely with them.
+
+6. In order for proper formatting of headers according to CSAS layout requirements, the headers must be typed in the appropriate case in .Rmd files. For example:
+
+Heading 1-beginning of a section or chapter; all caps. Prints as e.g. 1. INTRODUCTION
+```
+# THIS IS A MAIN HEADER 
+```
+Heading 2-subsection; all caps. Prints as e.g. 1.1  FIRST SUBSECTION
+```
+## THIS IS A SUBSECTION
+```
+Heading 3; sentence case. Prints as e.g. 1.2.1 This is the next layer
+```
+### This is the next layer
+```
+Heading 4-sentence case. Prints as e.g. 1.2.4.1 Yet another
+```
+#### Yet another
+```
