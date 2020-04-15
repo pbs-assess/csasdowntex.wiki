@@ -15,7 +15,7 @@ You must create two separate caption references for each figure and table and us
 ```
 Note that the `french` variable is declared in the first knitr code chunk in **index.Rmd** and is extracted from the YAML header at the top of **index.Rmd**. You only have to change the value in the YAML header to ```french: true``` to change all the figure and table captions. 
 
-1. **How do I include a citation or figure reference or r object value in a figure or table caption?**
+2. **How do I include a citation or figure reference or r object value in a figure or table caption?**
 
 ```
     ```{r chunk1}
@@ -30,7 +30,7 @@ Note that the `french` variable is declared in the first knitr code chunk in **i
     ```
 ```
 
-2. **How do I include extra packages for latex-rendered documents?**
+3. **How do I include extra packages for latex-rendered documents?**
 
 In the `index.Rmd` file, add the following to the YAML part (the section between the `---` and `---`) for whatever package you want to include. For this example it is the `threeparttablex` package:
 ```
@@ -49,14 +49,14 @@ header-includes:
   - \usepackage{threeparttablex}
   - \usepackage{caption}
 ```
-3. **I have added appendices after the bibliography, but they are appearing in the document before the bibliography. How do I make the bibliography appear before the appendices?**
+4. **I have added appendices after the bibliography, but they are appearing in the document before the bibliography. How do I make the bibliography appear before the appendices?**
 
 Add the following line where you want the bibliography to be placed:
 ```
 <div id="refs"></div>
 ```
 
-4. When I click on links in the PDF (e.g. figures or citations) they don't take me to the appropriate figure or reference. How do I fix that? Try running `tinytex::tlmgr_install("hyperref")`.
+5. When I click on links in the PDF (e.g. figures or citations) they don't take me to the appropriate figure or reference. How do I fix that? Try running `tinytex::tlmgr_install("hyperref")`.
 
 # Notes
 
