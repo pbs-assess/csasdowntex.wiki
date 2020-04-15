@@ -32,5 +32,5 @@ running mktexlsr ...
 done running mktexlsr.
 tlmgr.pl: package log updated: C:/Users/your_user_name/AppData/Roaming/TinyTeX/texmf-var/web2c/tlmgr.log
 ```
-[Back to README](https://github.com/pbs-assess/csasdown)
+
 
