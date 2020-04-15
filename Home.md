@@ -72,7 +72,7 @@ config <- bookdown:::load_config()
 rmarkdown::metadata
 ```
 
-For example if creating a CSAS SR document, the following YAML metadata will be in index.Rmd:
+For example if creating a CSAS SR document in French, the following YAML metadata will be in index.Rmd:
 
 ```
 output:
@@ -80,15 +80,10 @@ output:
    french: true
 ```
 
-In the setup R chunk, the following line of code would set up the language for R:
+In the setup R chunk, the following line of code sets the language for R:
 
 ```
 french <- rmarkdown::metadata$output$`csasdown::sr_pdf`$french
-```
-
-3. If writing the document in French, you can change the decimal point to a comma for all numeric values in the project using the following in the setup chunk:
-
-```
 if(french){
   options(OutDec =  ",")
 }
