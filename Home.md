@@ -1,5 +1,20 @@
 # FAQ
 
+1. **How do I make my table and figure captions in french automatically?**
+
+You must create two separate caption references and use an if statement to select which one is to be used. It is best to set this up for *every* figure and table when first writing the document, so that when you get your french translations back it is just a cut/paste exercise.
+
+```
+   (ref:my-caption) A figure caption in English.
+
+   (ref:my-caption-french) A figure caption in French.
+
+    ```{r figure-chunk-name, fig.cap = ifelse(french, "(ref:my-caption-french)", "(ref:my-caption)")
+
+    ```
+```
+Note that the `french` variable is declared in the first knitr code chunk in **index.Rmd** and is extracted from the YAML header at the top of **index.Rmd**. You only have to change the value in the YAML header to ```french: true``` to change all the figure and table captions. 
+
 1. **How do I include a citation or figure reference or r object value in a figure or table caption?**
 
 ```
@@ -13,7 +28,6 @@
     ```{r my-figure, fig.cap="(ref:my-caption)"}
     plot(1)
     ```
-
 ```
 
 2. **How do I include extra packages for latex-rendered documents?**
