@@ -80,7 +80,7 @@ output:
    french: true
 ```
 
-In the setup R chunk, the following line of code sets the language for R:
+In the setup R chunk, the following lines of code set the language for R:
 
 ```
 french <- rmarkdown::metadata$output$`csasdown::sr_pdf`$french
