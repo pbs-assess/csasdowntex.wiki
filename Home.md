@@ -148,4 +148,4 @@ Heading 4-sentence case. Prints as e.g. 1.2.4.1 Yet another
 ```
 #### Yet another
 ```
-7. This is a great resource for table-making: (http://haozhu233.github.io/kableExtra/best_practice_for_newline_in_latex_table.pdf)
+7. This is a great resource for inserting newlines in `kable` tables: (http://haozhu233.github.io/kableExtra/best_practice_for_newline_in_latex_table.pdf)
