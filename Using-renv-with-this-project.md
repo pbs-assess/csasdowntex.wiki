@@ -32,6 +32,7 @@ devtools::document()
 devtools::check()
 testthat::test()
 ```
+If you get an error and compilation stops saying a package can't be found, simply install the package as usual: `r install.packages("packagename")`. The package will be installed locally for the project.
 If any packages need updating, say 'Yes' and the newer versions will be loaded into your local csasdown library.
 If any were updated, you need to run:
 ```r
