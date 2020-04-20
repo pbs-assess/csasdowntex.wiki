@@ -24,3 +24,21 @@ On an **renv**-controlled project it will look something like:
 [2] "C:/Users/your_user_name/AppData/Local/Temp/RtmpkbgLSa/renv-system-library"
 ```
 Make sure yours looks like the latter for the csasdown project.
+
+Try running package documentation, package check, and tests:
+```r
+devtools::document()
+devtools::check()
+testthat::test()
+```
+If any packages need updating, say 'Yes' and the newer versions will be loaded into your local csasdown library.
+If any were updated, you need to run:
+```r
+renv::snapshot()
+```
+to update the package information. Make sure you have run the tests successfully first though.
+If you've taken a snapshot, the `renv.lock` file will be changed, and you will have to make a commit to the repository. When people pull this change, they will need to run:
+```r
+renv::restore()
+```
+to apply the changes to their local csasdown package libaries.
