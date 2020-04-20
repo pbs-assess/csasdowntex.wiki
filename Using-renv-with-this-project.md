@@ -42,3 +42,5 @@ If you've taken a snapshot, the `renv.lock` file will be changed, and you will h
 renv::restore()
 ```
 to apply the changes to their local csasdown package libaries.
+
+It would be a good idea to run the restore command above every time you pull from the repository.
