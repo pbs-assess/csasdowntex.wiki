@@ -1,0 +1,5 @@
+The package [renv](https://rstudio.github.io/renv/articles/renv.html#downloads) is a package-management system for R projects.
+
+csasdown uses renv to make sure any user of the package has the exact same versions of the dependency packages. After you clone the repository, and open the RStudio project for the first time, the script **renv/activate.R** will automatically run. This script creates the **renv** local package library on your machine. This could take a long time the first time you run it, depending on if you are missing some libraries on your machine or they are not of the same version csasdown uses.
+
+If there is an error during this process, and you are on Windows, the first thing to do is run: `r renv::equip()`. This will download the `curl` program which is a more advanced URL downloader than what standard `install.packages()` uses. Once you have done that, restart your R session, and run: `r source("renv/activate.R")` to complete the installation of the required libraries.
