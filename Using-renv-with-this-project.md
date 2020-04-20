@@ -39,7 +39,7 @@ If any were updated, you need to run:
 renv::snapshot()
 ```
 to update the package information. Make sure you have run the tests successfully first though.
-If you've taken a snapshot, the `renv.lock` file will be changed, and you will have to make a commit to the repository. When people pull this change, they will need to run:
+If you've taken a snapshot, the `renv.lock` file will be changed, and you will have to make a commit to the repository. When other developers of the csasdown package pull this change, they will need to run:
 ```r
 renv::restore()
 ```
