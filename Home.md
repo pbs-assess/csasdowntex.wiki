@@ -81,6 +81,14 @@ Add the following line where you want the bibliography to be placed:
 
 You need to type in `sink()` first.
 
+7. I have a script to make all my figures and no time to break the code into individual chunks. Can I just run my script and then add the finished figures into the document?
+
+Yes. Use this code to do so. You would have created all your figures in a directory called `figures` located in your project's root directory.
+
+```r
+knitr::include_graphics(here::here("figures/figure_name.png"))
+```
+
 # Notes
 
 1. To see the variables declared in `_bookdown.yml`, you can do the following from any R chunk within the project:
