@@ -45,6 +45,13 @@ csasdown::csas_table(d,
                    "English caption goes here."))
 ```
 
+**When you get your French translations back from CSAS:**
+
+1. Create a new branch in your Git repository called `french` and switch to it
+2. Change the language to `french` in `index.Rmd` as shown above
+3. Replace all the paragraph text with the French paragraphs
+4. Render the document
+
 ### Notes
 When producing both and English and a French version of a document, it is important to follow the language-specific formatting rules. These are controlled for you by the csasdown `french` setting, but if you add a number inline for example, you need to set it up with an `ifelse()` statement so that it renders correctly in both languages. For example, you would write the value 1.312 in your document like this:
 
