@@ -2,7 +2,7 @@
 
 1. **How do I make my table and figure captions in french automatically?**
 
-You must create two separate caption references for each figure and use an if statement to select which one is to be used. It is best to set this up for *every* figure when first writing the document, so that when you get your french translations back it is just a cut/paste exercise.
+> You must create two separate caption references for each figure and use an if statement to select which one is to be used. It is best to set this up for *every* figure when first writing the document, so that when you get your french translations back it is just a cut/paste exercise.
 
 ```r
    (ref:my-caption) A figure caption in English.
@@ -14,7 +14,7 @@ You must create two separate caption references for each figure and use an if st
     ```
 ```
 
-Table captions are created another way. The `csasdown::csas_table()` function has a `caption` argument where you place an `ifelse()` statement with the English and French captions.
+> Table captions are created another way. The `csasdown::csas_table()` function has a `caption` argument where you place an `ifelse()` statement with the English and French captions.
 
 ```r
 d <- tribble(
@@ -30,7 +30,7 @@ csasdown::csas_table(d,
                    "English caption goes here."))
 ```
 
-Note that the `french` variable is declared in the first knitr code chunk in **index.Rmd** and is extracted from the YAML header at the top of **index.Rmd**. You only have to change the value in the YAML header to ```french: true``` to change all the figure and table captions. 
+> Note that the `french` variable is declared in the first knitr code chunk in **index.Rmd** and is extracted from the YAML header at the top of **index.Rmd**. You only have to change the value in the YAML header to ```french: true``` to change all the figure and table captions. 
 
 2. **How do I include a citation or figure reference or r object value in a figure or table caption?**
 
@@ -49,41 +49,40 @@ Note that the `french` variable is declared in the first knitr code chunk in **i
 
 3. **How do I include extra packages for latex-rendered documents?**
 
-In the `index.Rmd` file, add the following to the YAML part (the section between the `---` and `---`) for whatever package you want to include. For this example it is the `threeparttablex` package:
+> In the `index.Rmd` file, add the following to the YAML part (the section between the `---` and `---`) for whatever package you want to include. For this example it is the `threeparttablex` package:
 ```
 header-includes:
   - \usepackage{threeparttablex}
 ```
-Note that if you need to include more than one package you will have to have them on the same line like this:
+> Note that if you need to include more than one package you will have to have them on the same line like this:
 ```
 header-includes:
   - \usepackage{threeparttablex} \usepackage{caption}
 ```
-
-This will NOT work, only the first one is added:
+> This will NOT work, only the first one is added:
 ```
 header-includes:
   - \usepackage{threeparttablex}
   - \usepackage{caption}
 ```
-4. **I have added appendices after the bibliography, but they are appearing in the document before the bibliography. How do I make the bibliography appear before the appendices?**
+4. **I have added appendices after the bibliography, but they are appearing in the document before the bibliography. How do > I make the bibliography appear before the appendices?**
 
-Add the following line where you want the bibliography to be placed:
+> Add the following line where you want the bibliography to be placed:
 ```
 <div id="refs"></div>
 ```
 
 5. When I click on links in the PDF (e.g. figures or citations) they don't take me to the appropriate figure or reference. How do I fix that?
 
- Try running `tinytex::tlmgr_install("hyperref")`.
+> Try running `tinytex::tlmgr_install("hyperref")`.
 
 6. When I render the document using `bookdown::render_book("index.Rmd")` and I have a `browser()` call, the code stops at the browser but when I type in the name of a variable to see what it's value is it shows nothing for it. Why?
 
-You need to type in `sink()` first.
+> You need to type in `sink()` first.
 
 7. I have a script to make all my figures and no time to break the code into individual chunks. Can I just run my script and then add the finished figures into the document?
 
-Yes. Use this code to do so. You would have created all your figures in a directory called `figures` located in your project's root directory.
+> Yes. Use this code to do so. You would have created all your figures in a directory called `figures` located in your project's root directory.
 
 ```r
 knitr::include_graphics(here::here("figures/figure_name.png"))
@@ -103,7 +102,7 @@ config <- bookdown:::load_config()
 rmarkdown::metadata
 ```
 
-For example if creating a CSAS SR document in French, the following YAML metadata will be in index.Rmd:
+> For example if creating a CSAS SR document in French, the following YAML metadata will be in index.Rmd:
 
 ```
 output:
@@ -111,7 +110,7 @@ output:
    french: true
 ```
 
-In the setup R chunk, the following lines of code set the language for R:
+> In the setup R chunk, the following lines of code set the language for R:
 
 ```
 french <- rmarkdown::metadata$output$`csasdown::sr_pdf`$french
@@ -134,7 +133,7 @@ if(french){
 ```
 ````
 
-The error for this was:
+> The error for this was:
 
 ```
 ! Misplaced \noalign.
@@ -147,7 +146,7 @@ Error: Failed to compile resdoc.tex. See https://yihui.name/tinytex/r/#debugging
 Execution halted
 ```
 
-And the resulting `TeX` file had broken code for the table with many `\textbackslash{}` commands peppered through it:
+> And the resulting `TeX` file had broken code for the table with many `\textbackslash{}` commands peppered through it:
 
 ```latex
 \textbackslash{}begin\{longtable\}\{rrr\} \textbackslash{}caption\{(\#tab:broken\_table)XX - This table is broken\}\textbackslash{} \toprule x \& y \& z\textbackslash{} \midrule 1 \& 5 \& 9\textbackslash{} 2 \& 6 \& 10\textbackslash{} 3 \& 7 \& 11\textbackslash{} 4 \& 8 \& 12\textbackslash{} \bottomrule \textbackslash{}end\{longtable\}
@@ -157,19 +156,19 @@ And the resulting `TeX` file had broken code for the table with many `\textbacks
 
 6. In order for proper formatting of headers according to CSAS layout requirements, the headers must be typed in the appropriate case in .Rmd files. For example:
 
-Heading 1-beginning of a section or chapter; all caps. Prints as e.g. 1. INTRODUCTION
+> Heading 1-beginning of a section or chapter; all caps. Prints as e.g. 1. INTRODUCTION
 ```
 # THIS IS A MAIN HEADER 
 ```
-Heading 2-subsection; all caps. Prints as e.g. 1.1  FIRST SUBSECTION
+> Heading 2-subsection; all caps. Prints as e.g. 1.1  FIRST SUBSECTION
 ```
 ## THIS IS A SUBSECTION
 ```
-Heading 3; sentence case. Prints as e.g. 1.2.1 This is the next layer
+> Heading 3; sentence case. Prints as e.g. 1.2.1 This is the next layer
 ```
 ### This is the next layer
 ```
-Heading 4-sentence case. Prints as e.g. 1.2.4.1 Yet another
+> Heading 4-sentence case. Prints as e.g. 1.2.4.1 Yet another
 ```
 #### Yet another
 ```
