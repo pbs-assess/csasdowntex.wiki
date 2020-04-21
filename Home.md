@@ -2,9 +2,9 @@
 
 1. **How do I make my table and figure captions in french automatically?**
 
-You must create two separate caption references for each figure and table and use an if statement to select which one is to be used. It is best to set this up for *every* figure and table when first writing the document, so that when you get your french translations back it is just a cut/paste exercise.
+You must create two separate caption references for each figure and use an if statement to select which one is to be used. It is best to set this up for *every* figure when first writing the document, so that when you get your french translations back it is just a cut/paste exercise.
 
-```
+```r
    (ref:my-caption) A figure caption in English.
 
    (ref:my-caption-french) A figure caption in French.
@@ -14,6 +14,22 @@ You must create two separate caption references for each figure and table and us
     ```
 ```
 Note that the `french` variable is declared in the first knitr code chunk in **index.Rmd** and is extracted from the YAML header at the top of **index.Rmd**. You only have to change the value in the YAML header to ```french: true``` to change all the figure and table captions. 
+
+Table captions are created another way. The `csasdown::csas_table()` function has a `caption` argument where you place an `ifelse()` statement with the English and French captions.
+
+```r
+d <- tribble(
+  ~Year, ~`Value 1`, ~`Value 2`,
+   2018,       1.12,       31.9,
+   2019,       2.32,        2.8,
+   2020,       3.67,      112.2)
+
+csasdown::csas_table(d,
+  align = c("c", "r", "r"),
+  caption = ifelse(french,
+                   "French caption goes here.",
+                   "English caption goes here."))
+```
 
 2. **How do I include a citation or figure reference or r object value in a figure or table caption?**
 
