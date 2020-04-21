@@ -1,11 +1,5 @@
-When producing both and English and a French version of a document, it is important to follow the language-specific formatting rules.
-
-Item | English | French
----|---|---
-Decimal separator | period | comma
-Long number separator | comma | space
-
-To render the document in French, simply open `index.Rmd` and change this:
+**How to render the document in French:**
+Open `index.Rmd` and change this:
 
 ```
 output:
@@ -20,7 +14,7 @@ output:
 ```
 and render as usual. You can switch back and forth at any time to see the changes in the examples. If you develop your document with this in mind you will save yourself a lot of work when you receive the translations and it's time to publish the French version. Render often in both languages when you are developing your document.
 
-**How to make table and figure captions in french automatically**
+**How to make table and figure captions in french automatically:**
 
 > You must create two separate caption references for each figure and use an if statement to select which one is to be used. It is best to set this up for *every* figure when first writing the document, so that when you get your french translations back it is just a cut/paste exercise.
 
@@ -50,3 +44,10 @@ csasdown::csas_table(d,
                    "English caption goes here."))
 ```
 
+### Notes
+When producing both and English and a French version of a document, it is important to follow the language-specific formatting rules.
+
+Item | English | French
+---|---|---
+Decimal separator | period | comma
+Long number separator | comma | space
