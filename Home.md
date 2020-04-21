@@ -1,6 +1,6 @@
 # FAQ
 
-1. **How do I make my table and figure captions in french automatically?**
+**1. How do I make my table and figure captions in french automatically?**
 
 > You must create two separate caption references for each figure and use an if statement to select which one is to be used. It is best to set this up for *every* figure when first writing the document, so that when you get your french translations back it is just a cut/paste exercise.
 
@@ -32,7 +32,7 @@ csasdown::csas_table(d,
 
 > Note that the `french` variable is declared in the first knitr code chunk in **index.Rmd** and is extracted from the YAML header at the top of **index.Rmd**. You only have to change the value in the YAML header to ```french: true``` to change all the figure and table captions. 
 
-2. **How do I include a citation or figure reference or r object value in a figure or table caption?**
+**2. How do I include a citation or figure reference or r object value in a figure or table caption?**
 
 ```
     ```{r chunk1}
@@ -47,7 +47,7 @@ csasdown::csas_table(d,
     ```
 ```
 
-3. **How do I include extra packages for latex-rendered documents?**
+**3. How do I include extra packages for latex-rendered documents?**
 
 > In the `index.Rmd` file, add the following to the YAML part (the section between the `---` and `---`) for whatever package you want to include. For this example it is the `threeparttablex` package:
 ```
@@ -65,18 +65,18 @@ header-includes:
   - \usepackage{threeparttablex}
   - \usepackage{caption}
 ```
-4. **I have added appendices after the bibliography, but they are appearing in the document before the bibliography. How do > I make the bibliography appear before the appendices?**
+**4. I have added appendices after the bibliography, but they are appearing in the document before the bibliography. How do > I make the bibliography appear before the appendices?**
 
 > Add the following line where you want the bibliography to be placed:
 ```
 <div id="refs"></div>
 ```
 
-5. **When I click on links in the PDF (e.g. figures or citations) they don't take me to the appropriate figure or reference. How do I fix that?**
+**5. When I click on links in the PDF (e.g. figures or citations) they don't take me to the appropriate figure or reference. How do I fix that?**
 
 > Try running `tinytex::tlmgr_install("hyperref")`.
 
-6. **When I render the document using `bookdown::render_book("index.Rmd")` and I have a `browser()` call, the code stops at the browser but when I type in the name of a variable to see what it's value is it shows nothing for it. Why?**
+**6. When I render the document using `bookdown::render_book("index.Rmd")` and I have a `browser()` call, the code stops at the browser but when I type in the name of a variable to see what it's value is it shows nothing for it. Why?**
 
 > You need to type in `sink()` first.
 
@@ -90,13 +90,13 @@ knitr::include_graphics(here::here("figures/figure_name.png"))
 
 # Notes
 
-1. To see the variables declared in `_bookdown.yml`, you can do the following from any R chunk within the project:
+**1. To see the variables declared in `_bookdown.yml`, you can do the following from any R chunk within the project:**
 
 ```
 config <- bookdown:::load_config()
 ```
 
-2. To access the YAML metadata located at the beginning of `index.Rmd`, you can look at the following list from any R chunk within the project:
+**2. To access the YAML metadata located at the beginning of `index.Rmd`, you can look at the following list from any R chunk within the project:**
 
 ```
 rmarkdown::metadata
@@ -119,7 +119,7 @@ if(french){
 }
 ```
 
-4. Knitr chunk names can only have numbers, letters, and dashes. Underscores are not permitted and will cause major problems in rendering with `bookdown`. Here is an example of a bad chunk:
+**3. Knitr chunk names can only have numbers, letters, and dashes. Underscores are not permitted and will cause major problems in rendering with `bookdown`. Here is an example of a bad chunk:**
 
 ````
 ```{r bad_chunkname, results = "asis"}
@@ -152,9 +152,9 @@ Execution halted
 \textbackslash{}begin\{longtable\}\{rrr\} \textbackslash{}caption\{(\#tab:broken\_table)XX - This table is broken\}\textbackslash{} \toprule x \& y \& z\textbackslash{} \midrule 1 \& 5 \& 9\textbackslash{} 2 \& 6 \& 10\textbackslash{} 3 \& 7 \& 11\textbackslash{} 4 \& 8 \& 12\textbackslash{} \bottomrule \textbackslash{}end\{longtable\}
 ```
 
-5. Do not include spaces or `~` in any folders in the path to your document. LaTeX doesn't play nicely with them.
+**4. Do not include spaces or `~` in any folders in the path to your document. LaTeX doesn't play nicely with them.**
 
-6. In order for proper formatting of headers according to CSAS layout requirements, the headers must be typed in the appropriate case in .Rmd files. For example:
+**5. In order for proper formatting of headers according to CSAS layout requirements, the headers must be typed in the appropriate case in .Rmd files. For example:**
 
 > Heading 1-beginning of a section or chapter; all caps. Prints as e.g. 1. INTRODUCTION
 ```
@@ -172,4 +172,4 @@ Execution halted
 ```
 #### Yet another
 ```
-7. This is a great resource for inserting newlines in `kable` tables: (http://haozhu233.github.io/kableExtra/best_practice_for_newline_in_latex_table.pdf)
+**6. This is a great resource for inserting newlines in `kable` tables:**(http://haozhu233.github.io/kableExtra/best_practice_for_newline_in_latex_table.pdf)
