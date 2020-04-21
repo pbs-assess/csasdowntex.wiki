@@ -1,4 +1,5 @@
 **How to render the document in French:**
+
 Open `index.Rmd` and change this:
 
 ```
@@ -45,7 +46,9 @@ csasdown::csas_table(d,
 ```
 
 ### Notes
-When producing both and English and a French version of a document, it is important to follow the language-specific formatting rules.
+When producing both and English and a French version of a document, it is important to follow the language-specific formatting rules. These are controlled for you by the csasdown `french` setting, but if you add a number inline for example, you need to set it up with an `ifelse()` statement so that it renders correctly in both languages. For example, you would write the value 1.312 in your document like this:
+
+**... and the value in 2019 was ```` `r ifelse(french, "1,312", "1.312")` ````. The ...**
 
 Item | English | French
 ---|---|---
