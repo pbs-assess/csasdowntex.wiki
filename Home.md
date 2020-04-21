@@ -13,7 +13,6 @@ You must create two separate caption references for each figure and use an if st
        # Figure or table R code goes here
     ```
 ```
-Note that the `french` variable is declared in the first knitr code chunk in **index.Rmd** and is extracted from the YAML header at the top of **index.Rmd**. You only have to change the value in the YAML header to ```french: true``` to change all the figure and table captions. 
 
 Table captions are created another way. The `csasdown::csas_table()` function has a `caption` argument where you place an `ifelse()` statement with the English and French captions.
 
@@ -30,6 +29,8 @@ csasdown::csas_table(d,
                    "French caption goes here.",
                    "English caption goes here."))
 ```
+
+Note that the `french` variable is declared in the first knitr code chunk in **index.Rmd** and is extracted from the YAML header at the top of **index.Rmd**. You only have to change the value in the YAML header to ```french: true``` to change all the figure and table captions. 
 
 2. **How do I include a citation or figure reference or r object value in a figure or table caption?**
 
