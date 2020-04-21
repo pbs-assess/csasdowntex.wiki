@@ -72,15 +72,15 @@ header-includes:
 <div id="refs"></div>
 ```
 
-5. When I click on links in the PDF (e.g. figures or citations) they don't take me to the appropriate figure or reference. How do I fix that?
+5. **When I click on links in the PDF (e.g. figures or citations) they don't take me to the appropriate figure or reference. How do I fix that?**
 
 > Try running `tinytex::tlmgr_install("hyperref")`.
 
-6. When I render the document using `bookdown::render_book("index.Rmd")` and I have a `browser()` call, the code stops at the browser but when I type in the name of a variable to see what it's value is it shows nothing for it. Why?
+6. **When I render the document using `bookdown::render_book("index.Rmd")` and I have a `browser()` call, the code stops at the browser but when I type in the name of a variable to see what it's value is it shows nothing for it. Why?**
 
 > You need to type in `sink()` first.
 
-7. I have a script to make all my figures and no time to break the code into individual chunks. Can I just run my script and then add the finished figures into the document?
+**7. I have a script to make all my figures and no time to break the code into individual chunks. Can I just run my script and then add the finished figures into the document?**
 
 > Yes. Use this code to do so. You would have created all your figures in a directory called `figures` located in your project's root directory.
 
