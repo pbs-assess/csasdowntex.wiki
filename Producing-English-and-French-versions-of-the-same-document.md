@@ -44,6 +44,23 @@ csasdown::csas_table(d,
                    "French caption goes here.",
                    "English caption goes here."))
 ```
+**Make sure all your table and figure-producing functions have a `translate` argument**
+
+When you write a function call to create a figure or table, you send it the value of `french` in the csas document, and then have translations happen from withing the functions. For example:
+
+```r
+plot_example <- function(translate =FALSE){
+  plot(1:10,
+       2000:2020,
+       xlab = ifelse(translate, rosettafish::en2fr("year"), "year"),
+       ylab = ifelse(translate, rosettafish::en2fr("age"), "age"))
+}
+plot_example(translate = french)
+```
+
+This way, you don't have to do anything when you change from English to French; the plot will change its text to reflect that.
+
+The [rosettafish](https://github.com/pbs-assess/rosettafish) package holds a terms dictionary which you can add new terms to with translations as you compile your document. Use [DeepTL](https://www.deepl.com/en/translator) to make these translations. Read the `rosettafish` documents on how to add new terms.
 
 **When you get your French translations back from CSAS:**
 
