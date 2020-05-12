@@ -60,6 +60,10 @@ header-includes:
 knitr::include_graphics(here::here("figures/figure_name.png"))
 ```
 
+**8. I tried to make a heading at 5 levels deep (or more) and it isn't working right. Why can't I go deeper than 4 levels of headings?**
+
+> This is a limitation of LaTeX. They have stated that this was done to avoid production of documents that are too complex (See [https://texfaq.org/FAQ-subsubsub]). There are non-standard ways to allow for more heading depths but we have decided not to pursue those in favour of keeping more maintainable LaTeX style-file code in the csasdown repository.
+
 # Notes
 
 **1. To see the variables declared in `_bookdown.yml`, you can do the following from any R chunk within the project:**
