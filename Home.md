@@ -149,9 +149,9 @@ Execution halted
 #### Yet another
 ```
 **6. If you have any tables in your document which span multiple pages and you want to repeat the header row on each
-page, you must use the `repeat_header` argument in `csas_table()` instead of piping using `kable_styling()`. If you do not, your page numbering in the citations will be off by one. See Issue #138 for more context. This code shows how it should be done:
+page, you must use the `repeat_header` argument in `csas_table()` instead of piping using `kable_styling()`. If you do not, your page numbering in the citations will be off by one. See Issue #138 for more context. This code shows how it should be done:**
 
-```
+```r
 csasdown::csas_table(df,
                      caption = "Caption text",
                      format = "latex",
@@ -162,7 +162,7 @@ csasdown::csas_table(df,
 
 This code shows how it should not be done:
 
-```
+```r
 csasdown::csas_table(df,
                      caption = "Caption text",
                      format = "latex",
