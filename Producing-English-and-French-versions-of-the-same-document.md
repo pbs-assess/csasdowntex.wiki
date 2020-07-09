@@ -70,9 +70,9 @@ The [rosettafish](https://github.com/pbs-assess/rosettafish) package holds a ter
 4. Render the document
 
 ### Notes
-When producing both and English and a French version of a document, it is important to follow the language-specific formatting rules. These are controlled for you by the csasdown `french` setting, but if you add a number inline for example, you need to set it up with an `ifelse()` statement so that it renders correctly in both languages. For example, you would write the value 1.312 in your document like this:
+When producing both and English and a French version of a document, it is important to follow the language-specific formatting rules. These are controlled for you by the csasdown `french` setting, but if you add a number inline for example, you need to set it up with an `if else` statement so that it renders correctly in both languages. For example, you would write the value 1.312 in your document like this:
 
-**... and the value in 2019 was ```` `r ifelse(french, "1,312", "1.312")` ````. The ...**
+**... and the value in 2019 was ```` `r if(french) "1,312" else "1.312"` ````. The ...**
 
 Item | English | French
 ---|---|---
