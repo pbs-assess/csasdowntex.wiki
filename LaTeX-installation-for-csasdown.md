@@ -33,4 +33,9 @@ done running mktexlsr.
 tlmgr.pl: package log updated: C:/Users/your_user_name/AppData/Roaming/TinyTeX/texmf-var/web2c/tlmgr.log
 ```
 
+If you get font errors during the latex step then re-generate your font maps by opening a terminal and typing `udpmap -sys`. Font errors typically look something like this:
+
+```
+! Font T1/pcr/m/n/12=pcrr8t at 12.0pt not loadable: Metric (TFM) file not found
+```
 
