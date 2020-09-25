@@ -175,3 +175,6 @@ The reason is that you need to have the extra argument `repeat_header_method` fo
 
 **7. This is a great resource for inserting newlines in `kable` tables:**(http://haozhu233.github.io/kableExtra/best_practice_for_newline_in_latex_table.pdf)
 
+**8. How do I get my URLs to be underlined?
+
+Use `\link{link text here}{http://www.your-url-here.com/}`
