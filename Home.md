@@ -177,4 +177,4 @@ The reason is that you need to have the extra argument `repeat_header_method` fo
 
 **8. How do I get my URLs to be underlined?**
 
-Use `\link{link text here}{http://www.your-url-here.com/}`
+Use `\link{http://www.your-url-here.com/}{link text here}`
