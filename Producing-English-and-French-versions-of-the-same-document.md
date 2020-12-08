@@ -1,19 +1,29 @@
 **How to render the document in French:**
 
-Open `index.Rmd` and change this:
+In general, the simplest way we've found to do translation is to:
+- copy the contents of the .Rmd files into corresponding .docx files
+- create an Excel spreadsheet with a row for each figure axis label, legend, etc. that needs to be translated but isn't directly within the .Rmd files
+- have the .docx files translated; include a set of instructions (here's [a template](https://www.dropbox.com/s/9gfchko35loyrno/00-translation-notes-example.docx?dl=1) to start
+- copy the contents of your report folder with the .Rmd files; e.g. `report` and `report-french`
+- paste the translated .docx files into the .Rmd; do this file by file and render the document to find any errors that translation has introduced
+
+As for figures and tables (and anything created by code)
+
+Open `index.Rmd` in your French report folder and change this (for example):
 
 ```
 output:
  csasdown::techreport_pdf:
    french: false
 ```
+
 to this:
+
 ```
 output:
  csasdown::techreport_pdf:
    french: true
 ```
-and render as usual. You can switch back and forth at any time to see the changes in the examples. If you develop your document with this in mind you will save yourself a lot of work when you receive the translations and it's time to publish the French version. Render often in both languages when you are developing your document.
 
 **How to make table and figure captions in french automatically:**
 
@@ -44,37 +54,43 @@ csasdown::csas_table(d,
                    "French caption goes here.",
                    "English caption goes here."))
 ```
-**Make sure all your table and figure-producing functions have a `translate` argument**
 
-When you write a function call to create a figure or table, you send it the value of `french` in the csas document, and then have translations happen from withing the functions. For example:
+**Make sure all your table and figure-producing functions create both French and English versions based on the `french` global option.
+
+E.g.
 
 ```r
-plot_example <- function(translate =FALSE){
-  plot(1:10,
-       2000:2020,
-       xlab = ifelse(translate, rosettafish::en2fr("year"), "year"),
-       ylab = ifelse(translate, rosettafish::en2fr("age"), "age"))
+library(rosettafish)
+
+plot_example <- function(){
+  french <- isTRUE(getOption("french"))
+  plot(1:10, 2011:2020, xlab = en2fr("year", french))
 }
-plot_example(translate = french)
+
+# English:
+plot_example()
+
+# French:
+options(french = TRUE)
+plot_example()
 ```
 
-This way, you don't have to do anything when you change from English to French; the plot will change its text to reflect that.
-
-The [rosettafish](https://github.com/pbs-assess/rosettafish) package holds a terms dictionary which you can add new terms to with translations as you compile your document. Use [DeepTL](https://www.deepl.com/en/translator) to make these translations. Read the `rosettafish` documents on how to add new terms.
-
-**When you get your French translations back from CSAS:**
-
-1. Create a new branch in your Git repository called `french` and switch to it
-2. Change the language to `french` in `index.Rmd` as shown above
-3. Replace all the paragraph text with the French paragraphs
-4. Render the document
-
-### Notes
-When producing both and English and a French version of a document, it is important to follow the language-specific formatting rules. These are controlled for you by the csasdown `french` setting, but if you add a number inline for example, you need to set it up with an `if else` statement so that it renders correctly in both languages. For example, you would write the value 1.312 in your document like this:
-
-**... and the value in 2019 was ```` `r if(french) "1,312" else "1.312"` ````. The ...**
+When producing both and English and a French version of a document, it is important to follow the language-specific formatting rules. 
 
 Item | English | French
 ---|---|---
 Decimal separator | period | comma
 Long number separator | comma | space
+
+You can set the decimal to comma with R global option:
+
+```r
+options(OutDec = ",")
+```
+
+You can set the long numbers separator with:
+
+```r
+x <- 123456789101112 
+formatC(x, format = "f", big.mark = " ", digits = 0)
+```
