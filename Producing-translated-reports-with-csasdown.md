@@ -17,7 +17,7 @@ output:
 In general, the simplest way we've found to get the content translated is:
 - copy the contents of the .Rmd files into corresponding .docx files
 - create an Excel spreadsheet with a row for each figure axis label, legend, etc. that needs to be translated but isn't directly within the .Rmd files
-- have the .docx files translated; include a set of instructions (here's [a template](https://www.dropbox.com/s/9gfchko35loyrno/00-translation-notes-example.docx?dl=1) to start
+- have the .docx files translated; include a set of instructions (here's [a template](https://www.dropbox.com/s/9gfchko35loyrno/00-translation-notes-example.docx?dl=1) to start)
 - copy the contents of your report folder with the .Rmd files; e.g. `report` and `report-french`
 - paste the translated .docx files into the .Rmd; do this file by file and render the document to find any errors that translation has introduced
 
