@@ -56,6 +56,8 @@ You can set the decimal to comma with R global option:
 options(OutDec = ",")
 ```
 
+Do this at the beginning of a French document. Note that in rare cases, this can create confusing errors if an R function is expecting decimals to be `.`.
+
 You can format the big/long numbers separator with `formatC()` for one-off numbers:
 
 ```r
@@ -65,7 +67,7 @@ formatC(x, format = "f", big.mark = " ", digits = 0)
 
 Or within knitr `kable()` tables (which is what `csasdown::csas_table()` is a wrapper for) with:
 
-```
+```r
 x <- as.data.frame(matrix(rnorm(60, 1e6, 1e4), 10))
 csasdown::csas_table(x, format.args = list(decimal.mark = ',', big.mark = " "))
 ```
