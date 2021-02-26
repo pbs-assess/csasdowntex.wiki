@@ -57,5 +57,4 @@ will produce the table on a landscape page with the headers on the preceding por
 \end{landscape}
 ````
 
-To get the exact correct code to place there, you will need to compile you document using the previous configuration, where the headers appear on the wrong page, and look at the .tex file output. Copy and paste the header latex from there into this latex chunk. This is necessary because you will not know ahead of time what the reference names inside the `\hypertarget{}` commands are going to be. Those are assigned by code at compile time.
-
+If you don't feel like figuring out the code to write there, you can get the exact correct code by compiling your document using the previous configuration, where the headers appear on the wrong page, and then looking at the .tex file output. Copy and paste the header latex from there into this latex chunk.
