@@ -10,7 +10,7 @@ To make tables on landscape pages, just make your call to `csas_table()` as usua
 
 This will work for any of the three documents.
 
-If you need to have the landscape table at the beginning of a section, your section header will apper on a different page. For example code like this:
+If you need to have the landscape table at the beginning of a section, your section header will appear on a different page. For example code like this:
 
 ````latex
 # TABLES, GRAPHICS, REFERENCES, AND LABELS {#ref-labels}
