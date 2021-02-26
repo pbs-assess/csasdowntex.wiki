@@ -33,6 +33,7 @@ If you need to have the landscape table at the beginning of a section, your sect
 # TABLES, GRAPHICS, REFERENCES, AND LABELS {#ref-labels}
 
 ## TABLES
+
 \begin{landscape}
 ```{r chunkname}
  csas_table(data)
