@@ -1,4 +1,4 @@
-To make tables in landscape, just make your call to `csas_table()` as usual and wrap the code chunk in these latex macros:
+To make tables on landscape pages, just make your call to `csas_table()` as usual and wrap the code chunk in these latex macros:
 
 ````latex
 \begin{landscape}
