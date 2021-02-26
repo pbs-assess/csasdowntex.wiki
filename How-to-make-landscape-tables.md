@@ -10,6 +10,23 @@ To make tables on landscape pages, just make your call to `csas_table()` as usua
 
 This will work for any of the three documents.
 
+If you have more than one landscape table in a row, wrap them all in the latex macro:
+
+````latex
+\begin{landscape}
+```{r table-1}
+ csas_table(data_1)
+```
+```{r table-2}
+ csas_table(data_2)
+```
+```{r table-3}
+ csas_table(data_3)
+```
+\end{landscape}
+````
+
+
 If you need to have the landscape table at the beginning of a section, your section header will appear on a different page. For example code like this:
 
 ````latex
