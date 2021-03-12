@@ -1,11 +1,11 @@
 To make tables on landscape pages, just make your call to `csas_table()` as usual and wrap the code chunk in these latex macros:
 
 ````latex
-\begin{landscape}
+\begin{landscapepage}
 ```{r chunkname}
  csas_table(data)
 ```
-\end{landscape}
+\end{landscapepage}
 ````
 
 This will work for any of the three documents.
@@ -13,7 +13,7 @@ This will work for any of the three documents.
 If you have more than one landscape table in a row, wrap them all in the latex macro:
 
 ````latex
-\begin{landscape}
+\begin{landscapepage}
 ```{r table-1}
  csas_table(data_1)
 ```
@@ -23,7 +23,7 @@ If you have more than one landscape table in a row, wrap them all in the latex m
 ```{r table-3}
  csas_table(data_3)
 ```
-\end{landscape}
+\end{landscapepage}
 ````
 
 
@@ -34,17 +34,17 @@ If you need to have the landscape table at the beginning of a section, your sect
 
 ## TABLES
 
-\begin{landscape}
+\begin{landscapepage}
 ```{r chunkname}
  csas_table(data)
 ```
-\end{landscape}
+\end{landscapepage}
 ````
 
 will produce the table on a landscape page with the headers on the preceding portrait page. This is undesirable. To make those headers appear on the landscape page immediately before the first table, you need to convert them from Markdown to latex and wrap them inside the latex landscape macros like this:
 
 ````latex
-\begin{landscape}
+\begin{landscapepage}
 \hypertarget{ref-labels}{%
 \section{TABLES, GRAPHICS, REFERENCES, AND LABELS}\label{ref-labels}}
 
@@ -54,7 +54,7 @@ will produce the table on a landscape page with the headers on the preceding por
 ```{r chunkname}
  csas_table(data)
 ```
-\end{landscape}
+\end{landscapepage}
 ````
 
 If you don't feel like typing out the latex, you can get the exact correct code by compiling your document using the previous configuration, where the headers appear on the wrong page, and then looking at the .tex file output. Copy and paste the header latex from there into this latex chunk.
