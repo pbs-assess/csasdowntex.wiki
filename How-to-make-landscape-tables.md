@@ -59,4 +59,4 @@ will produce the table on a landscape page with the headers on the preceding por
 \end{landscapepage}
 ````
 
-If you don't feel like typing out the LaTeX, you can get the exact correct code by compiling your document using the previous configuration, where the headers appear on the wrong page, and then looking at the .tex file output. Copy and paste the header LaTeX from there into this LaTeX chunk.
+If you don't feel like typing out the LaTeX, you can get the correct code by compiling your document using the previous configuration, where the headers appear on the wrong page, and then looking at the `.tex` file output. Copy and paste the LaTeX from there into this LaTeX chunk.
