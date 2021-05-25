@@ -64,11 +64,17 @@ You can format the big/long numbers separator with `formatC()` for one-off numbe
 ```r
 x <- 123456789101112 
 formatC(x, format = "f", big.mark = " ", digits = 0)
+#> "123 456 789 101 112"
 ```
 
 Or within knitr `kable()` tables (which is what `csasdown::csas_table()` is a wrapper for) with:
 
 ```r
-x <- as.data.frame(matrix(rnorm(60, 1e6, 1e4), 10))
+x <- data.frame(col1 = rnorm(3, 1e6, 1e4))
 csasdown::csas_table(x, format.args = list(decimal.mark = ',', big.mark = " "))
+#>       col1
+#> ----------
+#>  1 001 584
+#>  1 007 975
+#>  1 009 323
 ```
