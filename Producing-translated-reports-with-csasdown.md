@@ -72,7 +72,7 @@ Or within knitr `kable()` tables (which is what `csasdown::csas_table()` is a wr
 ```r
 x <- data.frame(col1 = rnorm(3, 1e6, 1e4))
 csasdown::csas_table(x, format.args = list(decimal.mark = ',', big.mark = " "))
-#>        col1
+#>         col1
 #> ------------
 #>  1 008 137,9
 #>    988 438,3
