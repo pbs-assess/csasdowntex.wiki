@@ -18,6 +18,8 @@ docker login
 ```
 Look under `Images` in the Docker Hub Desktop software if you want to see that it is loaded.
 
+*Once you have pulled an image, it will stay on your computer until you delete it, even if you reboot. So this step only needs to be done once, or if the image is upgraded.*
+
 Create a new directory wherever you want to put your new **techreport**, **resdoc**, or **SR** and navigate there in Powershell or terminal, and enter this code:
 ```
 docker run -d -p 8787:8787 --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
@@ -31,8 +33,6 @@ If there is a login screen asking for Rstudio name and password, use:
 username: rstudio
 password: qwerty
 ```
-*Once you have pulled an image, it will stay on your computer until you delete it, even if you reboot. So this step only needs to be done once, or if the image is upgraded.*
-
 An Rstudio instance opens in the browser. Create a new document and build as usual:
 ```
 csasdown::draft("resdoc")
