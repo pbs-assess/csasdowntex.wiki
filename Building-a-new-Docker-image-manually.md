@@ -7,7 +7,7 @@ Once satisfied, open a Powershell (Windows) or terminal and navigate to the **cs
 ```
 docker build . -t newid/csasdown
 ```
-where newid is a unique id name for this image. If you use **cgrandin/csasdown** it will overwrite that image.
+where **newid** is a unique id name for this image. If you use **cgrandin/csasdown** it will overwrite that image.
 
 Once it is built, you follow the instructions in https://github.com/pbs-assess/csasdown/wiki/Compiling-your-document-in-a-Docker-container, except the run command will use your new image name:
 ```
