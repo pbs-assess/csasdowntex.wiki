@@ -8,7 +8,10 @@ Once satisfied, open a Powershell (Windows) or terminal and navigate to the **cs
 docker build . -t newid/csasdown
 ```
 where **newid** is a unique id name for this image. If you use **cgrandin/csasdown** it will overwrite that image.
-
+If you accidentally overwrite the **cgrandin/csasdown** image, you can get it back by pulling again:
+```
+docker pull cgrandin/csasdown
+```
 Once it is built, you follow the instructions in https://github.com/pbs-assess/csasdown/wiki/Compiling-your-document-in-a-Docker-container, except the run command will use your new image name:
 ```
 docker run -d -p 8787:8787 --mount type=bind,source="$(pwd)",target=/home/rstudio newid/csasdown
