@@ -1,0 +1,55 @@
+To avoid installation of csasdown components altogether, you can create and compile csasdown documents from within a Docker container. The following instructions cover installation of Docker and getting the three document templates compiling:
+
+You will need to install Docker on a computer which you have administrative control over (not a DFO machine). You can use any operating system you wish, but if using Windows, you must have Windows 10:
+
+https://www.docker.com/products/docker-desktop
+
+Get a DockerHub account so you can get access to the csasdown docker image:
+
+https://hub.docker.com/
+
+Once Docker is installed and you have a Docker Hub account, open a Powershell window (Windows) or a terminal shell (MAC and Linux) and type:
+```
+docker pull cgrandin/csasdown
+```
+If it says you need credentials you will have to run the login command and provide your Docker Hub username and password at the prompts first, then try the pull again:
+```
+docker login
+```
+Look under `Images` in the Docker Hub Desktop software if you want to see that it is loaded.
+
+Create a new directory wherever you want to put your new **techreport**, **resdoc**, or **SR** and navigate there in Powershell or terminal, and enter this code:
+```
+docker run -d -p 8787:8787 --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
+```
+Then open a new tab in a web browser (It works perfectly in Chrome) and type this in the URL bar:
+```
+localhost:8787
+```
+If there is a login screen asking for Rstudio name and password, use:
+```
+username: rstudio
+password: qwerty
+```
+And an Rstudio instance opens in the browser. Create a new document and build as usual:
+```
+csasdown::draft("resdoc")
+bookdown::render_book("index.Rmd")
+```
+You should see the new files appear in your OS file explorer as well as in the RStudio panel.
+
+You can also run the `docker run` command above in a directory where you already have a project and the files will be linked automatically.
+
+That's it, no messing about with R packages or Latex.
+
+One last thing, if you ever want to install packages from github in your RStudio instance like this:
+```
+remotes::install_github("group/repo")
+```
+you must have a file called `.Renviron` in the folder and it must contain the text:
+```
+GITHUB_PAT = <gh_token>
+
+```
+where <gh_token> is a token you create on your GitHub account. There must be a newline after the line in the file. If you do not have this you will get a GitHub API error.
+
