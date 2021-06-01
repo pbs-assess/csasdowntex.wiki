@@ -31,7 +31,9 @@ If there is a login screen asking for Rstudio name and password, use:
 username: rstudio
 password: qwerty
 ```
-And an Rstudio instance opens in the browser. Create a new document and build as usual:
+*Once you have pulled an image, it will stay on your computer until you delete it, even if you reboot. So this step only needs to be done once, or if the image is upgraded.*
+
+An Rstudio instance opens in the browser. Create a new document and build as usual:
 ```
 csasdown::draft("resdoc")
 bookdown::render_book("index.Rmd")
