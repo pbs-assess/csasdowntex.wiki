@@ -42,6 +42,14 @@ You should see the new files appear in your OS file explorer as well as in the R
 
 You can also run the `docker run` command above in a directory where you already have a project and the files will be linked automatically.
 
+To run on other ports, so that you can have more than one container running at a time, in multiple browser tabs, change only the first port number and access localhost for than new number:
+```
+docker run -d -p 8000:8787 --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
+```
+Then open a new tab in a web browser (It works perfectly in Chrome) and type this in the URL bar:
+```
+localhost:8000
+```
 That's it, no messing about with R packages or Latex.
 
 One last thing, if you ever want to install packages from github in your RStudio instance like this:
