@@ -46,7 +46,7 @@ To run on other ports, so that you can have more than one container running at a
 ```
 docker run -d -p 8000:8787 --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
 ```
-Then open a new tab in a web browser (It works perfectly in Chrome) and type this in the URL bar:
+Then open a new tab in your web browser and type this in the URL bar:
 ```
 localhost:8000
 ```
