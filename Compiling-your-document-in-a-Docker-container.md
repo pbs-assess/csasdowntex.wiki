@@ -8,6 +8,8 @@ Get a DockerHub account so you can get access to the csasdown docker image:
 
 https://hub.docker.com/
 
+Docker installs the Linux subsystem (WSL2) on Windows 10 which allows you to run Linux natively inside Windows. If you want to install Linux, go to the Microsoft store now and search for `Ubuntu`. You can run docker commands from the Linux shell as well as the Powershell.
+
 Once Docker is installed and you have a Docker Hub account, open a Powershell window (Windows) or a terminal shell (MAC and Linux) and type:
 ```
 docker pull cgrandin/csasdown
