@@ -1,5 +1,3 @@
-Bonus - Docker installs the Linux subsystem (WSL2) on Windows 10 which allows you to run Linux natively inside Windows. If you want to install Linux, go to the Microsoft store and search for `Ubuntu`. You can run docker commands from the Linux shell as well as the Powershell.
-
 ## Building the image
 You're not really meant to change the `Dockerfile` and `install_packages.R` files in `csasdown`, but to make a copy of them and put them somewhere else where you make your changes. You will make a new, personal image which you then run. It won't be part of the `csasdown` image. Copy/paste the `docker` directory into another directory we will call `myproj/docker` where you can edit them.
 
