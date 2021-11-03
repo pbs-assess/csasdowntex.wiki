@@ -55,7 +55,7 @@ bookdown::render_book("index.Rmd")
 ```
 You should see the new files appear in your OS file explorer as well as in the RStudio panel.
 
-Note that if you do `getwd()` it will tell you that you are in `home/rstudio`. In fact you are actually in the directory you navigated to before running the `docker run` command . The reason for this is that `/home/rstudio` is the container working directory, and the files you see on your machine are mounted volumes which the container knows about. That is set up in the `--mount type=bind,source="$(pwd)"` part of the `docker/run` command.
+Note that if you do `getwd()` it will tell you that you are in `home/rstudio`. In fact you are actually writing to files in the directory you navigated to before running the `docker run` command. The reason for this is that `/home/rstudio` is the container's working directory, and the files you see on your machine are mounted volumes which the container knows about. That is set up in the `--mount type=bind,source="$(pwd)"` part of the `docker/run` command.
 
 You can also run the `docker run` command above in a directory where you already have a project and the files will be linked automatically.
 
