@@ -73,10 +73,10 @@ One last thing, if you ever want to install packages from github in your RStudio
 ```
 remotes::install_github("group/repo")
 ```
-you must have a file called `.Renviron` in the folder and it must contain the text:
+and you get a GitHub API error you may need a file called `.Renviron` in the directory which contains the text:
 ```
 GITHUB_PAT = <gh_token>
 
 ```
-where <gh_token> is a token you create on your GitHub account. There must be a newline after the line in the file. If you do not have this you will get a GitHub API error.
+where <gh_token> is a token you created on your GitHub account. There must be a newline after the line in the file.
 
