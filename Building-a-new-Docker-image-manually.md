@@ -1,5 +1,7 @@
 ## Building the image
-You're not really meant to change the `Dockerfile` and `install_packages.R` files in `csasdown`, but to make a copy of them and put them somewhere else where you make your changes. You will make a new, personal image which you then run. It won't be part of the `csasdown` image. Copy/paste the `docker` directory into another directory we will call `myproj/docker` where you can edit them.
+Only change the `Dockerfile` and `install_packages.R` files in `csasdown` if it is to be a global feature addition for all users.
+
+For personal changes only you will make a new, personal image which you then run. It won't be part of the `csasdown` image. Copy/paste the `docker` directory into another directory on your machine called `myproj/docker` for this wiki where you can edit them.
 
 Open the Linux shell (or Powershell) and navigate to the `myproj/docker` directory and made your changes to the `Dockerfile` and/or `install_packages.R` file, build the image:
 
