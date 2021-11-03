@@ -3,7 +3,11 @@ Only change the `Dockerfile` and `install_packages.R` files in `csasdown` if it 
 
 For personal changes only you will make a new, personal image which you then run. It won't be part of the `csasdown` image. Copy/paste the `docker` directory into another directory on your machine called `myproj/docker` for this wiki where you can edit them.
 
-Open the Linux shell (or Powershell) and navigate to the `myproj/docker` directory and made your changes to the `Dockerfile` and/or `install_packages.R` file, build the image:
+Open the Linux shell (or Powershell) and navigate to the `myproj/docker` directory and made your changes to the `Dockerfile` and/or `install_packages.R` file, build the image. but first pull rocker/tidyverse to get the newest version of everything this project it based on:
+
+`docker pull rocker/tidyverse`
+
+Then build the image:
 
 `docker build . --no-cache -t mydocker_username/myproj`
 
