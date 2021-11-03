@@ -36,7 +36,7 @@ Note the underscore in `_credSstore` and no `.exe` extension on `desktop`
 
 Look under `Images` in the Docker Hub Desktop software if you want to see that it is loaded.
 
-*Once you have pulled an image, it will stay on your computer until you delete it, even if you reboot. So this step only needs to be done once, or if the image is upgraded.*
+*Once you have pulled an image, it will stay on your computer until you delete it, even if you reboot. So this step only needs to be done once, or if the image is updated.*
 
 Create a new directory wherever you want to put your new **techreport**, **resdoc**, or **SR** and navigate there in Powershell or terminal, and enter this code (you can also go to a directory of a project you had crested previously):
 ```
