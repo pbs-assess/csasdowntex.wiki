@@ -18,6 +18,19 @@ If it says you need credentials you will have to run the login command and provi
 ```
 docker login
 ```
+If you get an error here like this: 
+
+`/usr/bin/docker-credential-desktop.exe: Invalid argument`
+
+Edit your `~/.docker/config.json` file so that the credSstore part looks like this:
+```
+{
+  "_credSstore": "desktop",
+  "experimental": "enabled"
+}
+```
+Note the underscore in `_credSstore` and no `.exe` extension on `desktop`
+
 Look under `Images` in the Docker Hub Desktop software if you want to see that it is loaded.
 
 *Once you have pulled an image, it will stay on your computer until you delete it, even if you reboot. So this step only needs to be done once, or if the image is upgraded.*
