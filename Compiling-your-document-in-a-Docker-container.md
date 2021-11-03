@@ -24,6 +24,7 @@ If you get an error here like this:
 
 `/usr/bin/docker-credential-desktop.exe: Invalid argument`
 
+This error seems to happen after updating Docker. It seems the update overwrites a file and we have to modify it post-update.
 Edit your `~/.docker/config.json` file so that the credSstore part looks like this:
 ```
 {
