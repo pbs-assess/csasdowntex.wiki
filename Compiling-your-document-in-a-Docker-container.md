@@ -67,7 +67,6 @@ Then open a new tab in your web browser and type this in the URL bar:
 ```
 localhost:8000
 ```
-That's it, no messing about with R packages or Latex.
 
 One last thing, if you ever want to install packages from github in your RStudio instance like this:
 ```
@@ -80,3 +79,5 @@ GITHUB_PAT = <gh_token>
 ```
 where <gh_token> is a token you created on your GitHub account. There must be a newline after the line in the file.
 
+
+That's it, you don't need R, RStudio, LaTeX, or anything else except Docker installed on your machine to make CSAS documents.
