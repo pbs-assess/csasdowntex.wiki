@@ -1,4 +1,4 @@
-This method allows you to build CSAS documents without having to install and configure R, RStudio, or LaTex. This also means that you do not have to worry about which versions of things you have since none of it need be installed on your machine. You only need to have **Docker** installed. Docker runs a **container** which is a type of virtual machine that contains everything including the Operating system, which is Linux in this case. The container can be run from any machine, regardless of its native Operating system.
+This method allows you to build CSAS documents without having to install and configure R, RStudio, or LaTex. This also means that you do not have to worry about which versions of things you have since none of it need be installed on your machine. You only need to have **Docker** installed. Docker runs a **container** which is a type of virtual machine that contains everything including the Operating system, which is Linux in this case. The container can be run from any machine, regardless of its native operating system.
 
 The following instructions cover installation of Docker and getting the three document templates compiling:
 
