@@ -2,7 +2,7 @@ This method allows you to build CSAS documents without having to install and con
 
 The following instructions cover installation of Docker and getting the three document templates compiling:
 
-You will need to install Docker on a computer which you have administrative control over (not a DFO machine). You can use any operating system you wish, but if using Windows, you must have Windows 10:
+You will need to install Docker on a computer which you have administrative control over (not a DFO machine). You can use any operating system you wish, but if using Windows, you must have at least Windows 10:
 
 https://www.docker.com/products/docker-desktop
 
@@ -38,7 +38,7 @@ Look under `Images` in the Docker Hub Desktop software if you want to see that i
 
 *Once you have pulled an image, it will stay on your computer until you delete it, even if you reboot. So this step only needs to be done once, or if the image is updated.*
 
-Create a new directory wherever you want to put your new **techreport**, **resdoc**, or **SR** and navigate there in Powershell or terminal, and enter this code (you can also go to a directory of a project you had crested previously):
+Create a new directory wherever you want to put your new **techreport**, **resdoc**, or **SR** and navigate there in Powershell or terminal, and enter this code (you can also go to a directory of a project you had created previously):
 ```
 docker run -d -p 8787:8787 --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
 ```
