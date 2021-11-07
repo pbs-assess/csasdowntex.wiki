@@ -1,7 +1,9 @@
+## Overview
 This method allows you to build CSAS documents without having to install and configure R, RStudio, or LaTex. This also means that you do not have to worry about which versions of things you have since none of it need be installed on your machine. You only need to have **Docker** installed. Docker runs a **container** which is a type of virtual machine that contains everything including the operating system, which is Linux in this case. The container can be run from any machine, regardless of its native operating system.
 
 The following instructions cover installation of Docker and getting the three document templates compiling:
 
+## Install Docker and get DockerHub account
 You will need to install Docker on a computer which you have administrative control over (not a DFO machine). You can use any operating system you wish, but if using Windows, you must have at least Windows 10:
 
 https://www.docker.com/products/docker-desktop
@@ -12,6 +14,7 @@ https://hub.docker.com/
 
 Docker installs the Linux subsystem (WSL2) on Windows 10 which allows you to run Linux natively inside Windows. If you want to install Linux, go to the Microsoft store now and search for `Ubuntu`. You can run docker commands from the Linux shell as well as the Powershell.
 
+## Pull the Docker image
 Once Docker is installed and you have a Docker Hub account, open Powershell or a Linux/MAC shell and type:
 ```
 docker pull cgrandin/csasdown
@@ -38,6 +41,7 @@ Look under `Images` in the Docker Hub Desktop software if you want to see that i
 
 *Once you have pulled an image, it will stay on your computer until you delete it, even if you reboot. So this step only needs to be done once, or if the image is updated.*
 
+## Run the Docker container
 Create a new directory wherever you want to put your new **techreport**, **resdoc**, or **SR** and navigate there in Powershell or terminal, and enter this code (you can also go to a directory of a project you had created previously):
 ```
 docker run -d -p 8787:8787 --name=resdoc --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
@@ -55,6 +59,8 @@ If there is a login screen asking for Rstudio name and password, use:
 username: rstudio
 password: qwerty
 ```
+
+## Build the **csasdown** document
 An Rstudio instance opens in the browser. Create a new document and build as usual:
 ```
 csasdown::draft("resdoc")
@@ -66,6 +72,7 @@ Note that if you do `getwd()` it will tell you that you are in `home/rstudio`. I
 
 You can also run the `docker run` command above in a directory where you already have a project and the files will be linked automatically.
 
+## Running multiple containers simultaneously
 To run on other ports, so that you can have more than one container running at a time, in multiple browser tabs, change only the first port number and access localhost for than new number:
 ```
 docker run -d -p 8000:8787 --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
@@ -74,7 +81,7 @@ Then open a new tab in your web browser and type this in the URL bar:
 ```
 localhost:8000
 ```
-
+## Installing packages from GitHub in the container
 One last thing, if you ever want to install packages from github in your RStudio instance like this:
 ```
 remotes::install_github("group/repo")
