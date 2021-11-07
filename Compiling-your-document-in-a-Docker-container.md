@@ -40,12 +40,16 @@ Look under `Images` in the Docker Hub Desktop software if you want to see that i
 
 Create a new directory wherever you want to put your new **techreport**, **resdoc**, or **SR** and navigate there in Powershell or terminal, and enter this code (you can also go to a directory of a project you had created previously):
 ```
-docker run -d -p 8787:8787 --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
+docker run -d -p 8787:8787 --name=resdoc --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
 ```
-Then open a new tab in a web browser (It works perfectly in Chrome) and type this in the URL bar:
+Note that the `--name` argument defines the name of the container and giving it a meaningful name will make it easy to find in your container list later. If omitted, Docker assigns a meaningless unique two-word phrase.
+
+Now either open a new tab in a web browser (I works great in Chrome) and type this in the URL bar:
 ```
 localhost:8787
 ```
+Or open the Docker App, find the container you just ran, hover over it, and click the web launch button which looks like a square with an arrow pointing diagonally up and to the right out of it.
+
 If there is a login screen asking for Rstudio name and password, use:
 ```
 username: rstudio
