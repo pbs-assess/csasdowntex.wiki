@@ -73,16 +73,17 @@ Note that if you do `getwd()` it will tell you that you are in `home/rstudio`. I
 You can also run the `docker run` command above in a directory where you already have a project and the files will be linked automatically.
 
 ## Running multiple containers simultaneously
-To run on other ports, so that you can have more than one container running at a time, in multiple browser tabs, change only the first port number and access localhost for than new number:
+To do this you must run on a unique port for each instance, and each container instance will run in a new browser tab. For each new instance, change only the first port number:
 ```
 docker run -d -p 8000:8787 --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
 ```
-Then open a new tab in your web browser and type this in the URL bar:
+Then open a new tab in your web browser and type the following in the URL bar (or click the web launch button for the new container in the Docker app).
 ```
 localhost:8000
 ```
+
 ## Installing packages from GitHub in the container
-One last thing, if you ever want to install packages from github in your RStudio instance like this:
+If you ever want to install packages from GitHub in your RStudio instance like this:
 ```
 remotes::install_github("group/repo")
 ```
@@ -94,4 +95,4 @@ GITHUB_PAT = <gh_token>
 where <gh_token> is a token you created on your GitHub account. There must be a newline after the line in the file.
 
 
-That's it, you don't need R, RStudio, LaTeX, or anything else except Docker installed on your machine to make CSAS documents.
+That's it, you don't need R, RStudio, LaTeX, or anything else installed on your machine to make CSAS documents.
