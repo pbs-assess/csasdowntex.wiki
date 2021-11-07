@@ -11,7 +11,7 @@ Then build the image:
 
 `docker build . --no-cache -t mydocker_username/myproj`
 
-If you are satisfied with your new image you can push it to your Docker Hub account if you want. This assumes you made an account with the user name `mydocker_username`. Docker knows the URL and will push directly to Docker Hub.
+If you are satisfied with your new image you can push it to your Docker Hub account if you want. This assumes you made an account with the user name `mydocker_username`. Docker knows the URL and will push directly to DockerHub.
 
 `docker push mydocker_username/myproj`
 
