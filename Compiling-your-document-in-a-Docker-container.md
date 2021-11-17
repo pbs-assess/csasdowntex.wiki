@@ -12,7 +12,7 @@ Get a DockerHub account so you can get access to the csasdown docker image:
 
 https://hub.docker.com/
 
-Docker installs the Linux subsystem (WSL2) on Windows 10 which allows you to run Linux natively inside Windows. If you want to install Linux, go to the Microsoft store now and search for `Ubuntu`. You can run docker commands from the Linux shell as well as the Powershell.
+Docker installs the Linux subsystem (WSL2) on Windows 10 which allows you to run Linux natively inside Windows. If you want to install Linux, go to the Microsoft store and search for `Ubuntu` and install it. You can run docker commands from the Linux shell as well as the Powershell.
 
 ## Pull the Docker image
 Once Docker is installed and you have a Docker Hub account, open Powershell or a Linux/MAC shell and type:
@@ -23,36 +23,38 @@ If it says you need credentials you will have to run the login command and provi
 ```
 docker login
 ```
-If you get an error here like this: 
+If you are using Linux on Windows and get an error like this: 
 
 `/usr/bin/docker-credential-desktop.exe: Invalid argument`
 
 This error seems to happen after updating Docker. It seems the update overwrites a file and we have to modify it post-update.
-Edit your `~/.docker/config.json` file so that the credSstore part looks like this:
+Edit your `~/.docker/config.json` file so that the credSstore line looks like it does here:
 ```
 {
   "_credSstore": "desktop",
   "experimental": "enabled"
 }
 ```
-Note the underscore in `_credSstore` and no `.exe` extension on `desktop`
+Note there is an underscore in `_credSstore` and no `.exe` extension in `desktop`
 
 Look under `Images` in the Docker Hub Desktop software if you want to see that it is loaded.
 
 *Once you have pulled an image, it will stay on your computer until you delete it, even if you reboot. So this step only needs to be done once, or if the image is updated.*
 
 ## Run the Docker container
-Create a new directory wherever you want to put your new **techreport**, **resdoc**, or **SR** and navigate there in Powershell or terminal, and enter this code (you can also go to a directory of a project you had created previously from your own system or using a Docker container):
+Create a new directory wherever you want to put your new **techreport**, **resdoc**, or **SR** and navigate there in Powershell or terminal, and enter this command (you can also go to a directory of a project you had created previously from your own system or using a Docker container):
 ```
 docker run -d -p 8787:8787 --name=resdoc --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
 ```
 Note that the `--name` argument defines the name of the container and giving it a meaningful name will make it easy to find in your container list later. If omitted, Docker assigns a meaningless unique two-word phrase.
 
-Now either open a new tab in a web browser (I works great in Chrome) and type this in the URL bar:
+To launch RStudio server, either:
+1. Open a new tab in a web browser (I works great in Chrome) and type this in the URL bar:
 ```
 localhost:8787
 ```
-Or open the Docker App, find the container you just ran, hover over it, and click the web launch button which looks like a square with an arrow pointing diagonally up and to the right out of it.
+or
+2. Open the Docker App, find the container you just ran, hover over it, and click the web launch button which looks like a square with an arrow pointing diagonally up and to the right out of it.
 
 If there is a login screen asking for Rstudio name and password, use:
 ```
@@ -77,7 +79,7 @@ To do this you must run on a unique port for each instance, and each container i
 ```
 docker run -d -p 8000:8787 --mount type=bind,source="$(pwd)",target=/home/rstudio cgrandin/csasdown
 ```
-Then open a new tab in your web browser and type the following in the URL bar (or click the web launch button for the new container in the Docker app).
+Then open a new tab in your web browser and type the following in the URL bar:
 ```
 localhost:8000
 ```
