@@ -49,7 +49,7 @@ docker run -d -p 8787:8787 --name=resdoc --mount type=bind,source="$(pwd)",targe
 Note that the `--name` argument defines the name of the container and giving it a meaningful name will make it easy to find in your container list later. If omitted, Docker assigns a meaningless unique two-word phrase.
 
 To launch RStudio server, either:
-1. Open a new tab in a web browser (I works great in Chrome) and type this in the URL bar:
+1. Open a new tab in a web browser (tested in Chrome) and type this in the URL bar:
 ```
 localhost:8787
 ```
