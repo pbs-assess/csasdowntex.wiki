@@ -1,4 +1,4 @@
-To make tables on landscape pages, make your call to `csasdown::csas_table()` as usual and wrap the code chunk in the LaTeX environment `landscapepage`:
+To make tables on landscape pages, make your call to `csasdown::csas_table()` as usual and wrap the code chunk in the LaTeX environment `landscapepage` (note the environment is 'landscape**page**' *not* 'landscape'):
 
 ````latex
 \begin{landscapepage}
