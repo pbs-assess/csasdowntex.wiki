@@ -10,8 +10,6 @@ See these issues for details on this:
 
 2. All tables must be able to be `Autotagged` or have the `Reading Order->Table` process applied to them within Adobe Acrobat DC Pro. This does not make completely correctly tagged tables but it is very close and as good as we can do with the automation. The last steps of fixing individual tables may still have to be performed. For example, table captions will be left as \<P\> tags outside the table. They should be changed to \<Caption\> tags and dragged inside the table tag structure.
 
-3. Alternative text for figures is implemented automatically within csasdown.
-
 ## Data syntax that will allow correct table tagging in the Adobe software
 
 - Some but not all of the tables will be tagged correctly by `Autotagging`, the rest will have to be done one by one using the `Reading Order->Table` method. In that case, make sure to select the whole table, including the header and footer lines.
