@@ -10,7 +10,7 @@ See these issues for details on this:
 
 2. All tables must be able to be `Autotagged` or have the `Reading Order->Table` process applied to them within Adobe Acrobat DC Pro. This does not make completely correctly tagged tables but it is very close and as good as we can do with the automation. The last steps of fixing individual tables may still have to be performed. For example, table captions will be left as \<P\> tags outside the table. They should be changed to \<Caption\> tags and dragged inside the table tag structure.
 
-3. Alternative text for figures has been implemented. Each `knitr` chunk which plots a figure must have the chunk option `is.fig = TRUE` or an error will occur. If alternative text is required for the figure, you add a chunk option `alt.text = "The alternative text"`. By default this will be the empty string, so it doesn't need to be set necessarily if `is.fig = TRUE` is set. The code uses `knit_hooks()` in the setup chunk of `hake-assessment.rnw` to record the alternative text strings and later, once the TEX file has been constructed, match them up with the `includegraphics` entries and wrap those with `pdftooltip{}{Alt text}` with the `add_alt_text()` function. This way each figure can have its own alternative text.
+3. Alternative text for figures is implemented automatically within csasdown.
 
 ## Data syntax that will allow correct table tagging in the Adobe software
 
