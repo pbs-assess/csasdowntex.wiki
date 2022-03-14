@@ -2,7 +2,7 @@
 
 **1. How do I make my table and figure captions in french automatically?**
 
-> See the Wiki page dedicated to English/French document building: [Producing-English-and-French-versions-of-the-same-document](https://github.com/pbs-assess/csasdown/wiki/Producing-English-and-French-versions-of-the-same-document)
+> See the [Wiki page](https://github.com/pbs-assess/csasdown/wiki/Producing-translated-reports-with-csasdown) dedicated to English/French document building.
 
 **2. How do I include a citation or figure reference or r object value in a figure or table caption?**
 
