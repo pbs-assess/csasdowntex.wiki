@@ -1,0 +1,1 @@
+If using the original `resdoc` templates, you will need the new YAML arguments: `french_abstract` and `french_address`.
