@@ -1,3 +1,10 @@
+Ricard, D., Gomez, C., Emberley, J., Regnier-McKellar, C. and Martin, R. 2022. Marine fish and
+invertebrate atlas: geographic distribution, population indices and environmental associations
+of marine species in the Scotian Shelf and Bay of Fundy derived from the annual Maritimes
+summer survey (1970-2020). Can. Tech. Rep. Fish. Aquat. Sci. 3498: viii + 192 p.
+[[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41066005.pdf)]
+[[GitHub repository](https://github.com/dfo-gulf-science/Maritimes-SUMMER-Atlas)]
+
 Stoyel, Q., Finnis, S., Gomez, C., Lazin, G., Daigle, R., Brager, L., Hamer, A., Smith,
 C., Beauchesne, D., Cazelles, K., Butler, S., 2022. An open, efficient, and transparent
 spatial reproducible reporting tool for data discovery and science advice. Can. Tech.
