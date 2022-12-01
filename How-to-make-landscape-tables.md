@@ -1,7 +1,5 @@
 To make tables on landscape pages, make your call to `csasdown::csas_table()` as usual and wrap the code chunk in the LaTeX environment `landscapepage` (note the environment is 'landscape**page**' *not* 'landscape'):
 
-(Also note that as of November 2022, the environment is called `turn` in an SR *not* `landscapepage`.)
-
 ````latex
 \begin{landscapepage}
 ```{r chunkname}
