@@ -37,6 +37,8 @@ header-includes:
   - \usepackage{threeparttablex}
   - \usepackage{caption}
 ```
+Another method of adding tex content (frrm a tex file) is described in the [glossaries](https://github.com/pbs-assess/csasdown/wiki/Using-the-%60glossaries%60-LaTeX-package#latex-header--preamble) page.
+
 **4. I have added appendices after the bibliography, but they are appearing in the document before the bibliography. How do I make the bibliography appear before the appendices?**
 
 > Add the following line where you want the bibliography to be placed:
