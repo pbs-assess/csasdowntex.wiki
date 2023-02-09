@@ -64,11 +64,11 @@ output:
 ```
 
 ## LaTeX document 
-Content can be added in the document. You can simply make it know that a word from the glossary is used using the `gls()` in markdown
+Content can be added in the document. You can simply make it known that a word from the glossary is used using the `gls{}` in your markdown text:
 ``` markdown
 # Introduction {#sec:introduction}
-Sometimes more than one \gls(Set) is taken at the same \gls(Station).
-This is the case for when both trawling and CTD data need to be recorded at the same station.
+Sometimes more than one \gls{Set} is taken at the same \gls{Station}.
+This is the case for when both trawling and CTD data need to be recorded for the same station.
 ```
 
 LaTeX block
