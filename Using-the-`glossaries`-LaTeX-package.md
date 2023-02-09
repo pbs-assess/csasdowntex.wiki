@@ -72,10 +72,10 @@ This is the case for when both trawling and CTD data need to be recorded at the 
 ```
 
 LaTeX block
-``` markdown
+```` markdown
 # Lexicon {#lexicon}
 <!-- see glossary.tex for glossary entries -->
 ```{=latex}
 \printnoidxglossary[sort=word]
 ```
-```
+````
