@@ -1,6 +1,6 @@
 # The `glossaries` package
 The [`glossaries`](https://en.wikibooks.org/wiki/LaTeX/Glossary) LaTeX package can be used to manage key expressions (usually technical terms and acronyms).
-It allows you to quickly generate a glossaries page with definitions, related terms, and page numbers to where the terms appea rint he text.
+It allows you to quickly generate a glossaries page with definitions, related terms, and page numbers to where the terms appear in the text.
 Hyperlinks between instances in the text and its glossary entry can easily be generated.
 
 Bookdown support for this package is currently lacking for generic outputs, see [Issue #199](https://github.com/rstudio/bookdown/issues/199).
