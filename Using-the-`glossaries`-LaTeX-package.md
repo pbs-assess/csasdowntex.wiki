@@ -81,4 +81,6 @@ LaTeX block
 ```{=latex}
 \printnoidxglossary[sort=word]
 ```
+`r if(knitr:::is_latex_output()) '% end csasdown appendix'`
+
 ````
