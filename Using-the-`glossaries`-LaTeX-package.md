@@ -73,7 +73,10 @@ This is the case for when both trawling and CTD data need to be recorded for the
 
 LaTeX block
 ```` markdown
-# Lexicon {#lexicon}
+`r if(knitr:::is_latex_output()) '% begin csasdown appendix'`
+`r if(!knitr:::is_latex_output()) '# (APPENDIX) Appendix {-}'`
+
+<!-- No need to create a section header, it is done by \printnoidxglossary -->
 <!-- see glossary.tex for glossary entries -->
 ```{=latex}
 \printnoidxglossary[sort=word]
