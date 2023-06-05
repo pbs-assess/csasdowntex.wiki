@@ -1,3 +1,9 @@
+Ricard, D., Fishman, D., Rolland, N., Sylvain, F.-É., Turcotte, F. and Vergara, P. 2023. Validation
+of the paired sets from the comparative fishing experiments conducted between *CCGS Teleost*
+and *CCGS Capt. Jacques Cartier* in the southern Gulf of St. Lawrence, September 2021 and
+2022. Can. Tech. Rep. Fish. Aquat. Sci. 3547: v + 274 p.
+[[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41115478.pdf)]
+
 Ricard, D., Gomez, C., Emberley, J., Regnier-McKellar, C. and Martin, R. 2022. Marine fish and
 invertebrate atlas: geographic distribution, population indices and environmental associations
 of marine species in the Scotian Shelf and Bay of Fundy derived from the annual Maritimes
