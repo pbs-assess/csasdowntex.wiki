@@ -46,6 +46,8 @@ browseURL(getwd())
 csasdown::render_sar()
 ```
 
+If this is your first time, this may take a long time as tinytex installs LaTeX packages.
+
 7. Now look in the `_book` folder for the file `fsar.docx` and open that in MS Word to read it.
 
 ```r
