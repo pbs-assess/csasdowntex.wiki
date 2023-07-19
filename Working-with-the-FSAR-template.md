@@ -1,6 +1,6 @@
 The FSAR template is still in early development within csasdown. The template takes a set of R Markdown files, creates a .docx version of an FSAR with meta-data such as the title, report number, region, and regional CSA address and content derived from rendering the R Markdown files.
 
-The use case is for individuals who already have their Research Document in csasdown or some other reproducible format and wish to use that code to draft a reproducible FSAR.
+The use case is for individuals who already have their Research Document in csasdown (or in other R or R Markdown files) and wish to use that code to draft a reproducible FSAR.
 
 Although it's likely possible to take a csasdown FSAR to completion entirely from R Markdown files, a user may also choose at some point to start editing the .docx file and track changes as they circulate the document amongst contributors and participants of the CSAS meeting.
 
