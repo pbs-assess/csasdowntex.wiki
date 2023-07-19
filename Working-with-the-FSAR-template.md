@@ -40,7 +40,7 @@ csasdown::draft("fsar")
 browseURL(getwd())
 ```
 
-6. Render the document by clicking the 'Knit' button in RStudio or running:
+6. Within the RStudio project, open the file `index.Rmd`. Render the document by clicking the 'Knit' button in RStudio or running:
 
 ```r
 csasdown::render_sar()
