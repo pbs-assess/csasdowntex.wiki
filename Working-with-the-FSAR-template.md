@@ -30,7 +30,7 @@ csasdown::draft("fsar")
 4. Navigate to that folder in your file system and open the `fsar-test.Rroj` (or otherwise named) RStudio project. You can open the folder quickly with:
 
 ```r
-browseURL(getwd())
+browseURL(".")
 ```
 
 5. Within the RStudio project, open the file `index.Rmd`. Render the document by clicking the 'Knit' button in RStudio or running:
@@ -42,7 +42,7 @@ csasdown::render_sar()
 6. Now look in the `_book` folder for the file `fsar.docx` and open that in MS Word to read it.
 
 ```r
-browseURL(getwd())
+browseURL("_book")
 ```
 
 7. Close the MS Word file. Try editing the file `01_fsar.Rmd` and `index.Rmd`, re-knitting, and opening the .docx file again.
