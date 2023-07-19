@@ -4,6 +4,8 @@ The use case is for individuals who already have their Research Document in csas
 
 Although it's likely possible to take a csasdown FSAR to completion entirely from R Markdown files, a user may also choose at some point to start editing the .docx file and track changes as they circulate the document amongst contributors and participants of the CSAS meeting.
 
+## Steps to work through an example:
+
 1. Install tinytex:
 
 ```r
