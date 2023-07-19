@@ -1,3 +1,9 @@
+The FSAR template is still in early development within csasdown. The template creates a .docx version of an FSAR and injects meta-data such as the title, report number, region, and regional CSA address, as well as rendering the main content from the R Markdown files. 
+
+The use case is for individuals who already have their Research Document in csasdown or some other reproducible format and wish to turn that into a draft FSAR.
+
+Although it's likely possible to take a csasdown FSAR to completion entirely from Rmd files, a user may also choose at some point to start editing the .docx file and track changes as they circulate the document amongst contributors and participants of the CSAS meeting.
+
 1. Install tinytex:
 
 ```r
