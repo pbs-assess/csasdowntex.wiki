@@ -60,6 +60,12 @@ Continue as needed. At any point you can choose to stop updating the .docx from 
 
 ## Screenshots and previews
 
+The .docx file:
+
+<img width="1152" alt="image" src="https://github.com/pbs-assess/csasdown/assets/19349/422b2017-c8cf-4386-b7b2-4b09f0f329e3">
+
+<img width="344" alt="image" src="https://github.com/pbs-assess/csasdown/assets/19349/aa6a4327-e616-47f6-af12-8dd664bd530e">
+
 The meta-data section to edit:
 
 ```Rmd
@@ -78,12 +84,6 @@ inuktitut_citation: "Inuktitut citation here"
 context: |
   Here is the context text. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 ```
-
-The .docx file:
-
-<img width="1152" alt="image" src="https://github.com/pbs-assess/csasdown/assets/19349/422b2017-c8cf-4386-b7b2-4b09f0f329e3">
-
-<img width="344" alt="image" src="https://github.com/pbs-assess/csasdown/assets/19349/aa6a4327-e616-47f6-af12-8dd664bd530e">
 
 ## Example of content to edit
 
