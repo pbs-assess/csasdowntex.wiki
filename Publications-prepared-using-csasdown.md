@@ -1,3 +1,7 @@
+Clay, S. and Devred, E. 2023. SOPhyE Satellite Data Processing Technical Report Series: 1.
+Ocean Colour Satellite Intercalibration. Can. Tech. Rep. Fish. Aquat. Sci. 3560: vi + 42 p.
+[[English](https://publications.gc.ca/site/eng/9.926111/publication.html)]
+
 Ricard, D., Fishman, D., Rolland, N., Sylvain, F.-É., Turcotte, F. and Vergara, P. 2023. Validation
 of the paired sets from the comparative fishing experiments conducted between *CCGS Teleost*
 and *CCGS Capt. Jacques Cartier* in the southern Gulf of St. Lawrence, September 2021 and
