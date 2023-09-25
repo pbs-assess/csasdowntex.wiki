@@ -1,3 +1,5 @@
+Hebert, D., Layton, C., Brickman, D., and Galbraith, P.S. 2023. Physical Oceanographic Conditions on the Scotian Shelf and in the Gulf of Maine during 2022. Can. Tech. Rep. Hydrogr. Ocean Sci. 359: vi + 81 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-18-359-eng.pdf)]
+
 Clay, S. and Devred, E. 2023. SOPhyE Satellite Data Processing Technical Report Series: 1.
 Ocean Colour Satellite Intercalibration. Can. Tech. Rep. Fish. Aquat. Sci. 3560: vi + 42 p.
 [[English](https://publications.gc.ca/site/eng/9.926111/publication.html)]
