@@ -1,4 +1,4 @@
-Neves, B.M., Auger, V., Edinger, E., Lockhart, P., and Morrissey, C. 2023. Preparing for remotely operated vehicle (ROV) seafloor surveys: a descriptive checklist for ocean scientists and managers. Can. Tech. Rep. Fish. Aquat. Sci. 3578: ix + 37 p.
+Neves, B.M., Auger, V., Edinger, E., Lockhart, P., and Morrissey, C. 2023. Preparing for remotely operated vehicle (ROV) seafloor surveys: a descriptive checklist for ocean scientists and managers. Can. Tech. Rep. Fish. Aquat. Sci. 3578: ix + 37 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41212459.pdf)]
 
 Hebert, D., Layton, C., Brickman, D., and Galbraith, P.S. 2023. Physical Oceanographic Conditions on the Scotian Shelf and in the Gulf of Maine during 2022. Can. Tech. Rep. Hydrogr. Ocean Sci. 359: vi + 81 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-18-359-eng.pdf)]
 
