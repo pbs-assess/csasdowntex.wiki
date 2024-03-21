@@ -33,6 +33,15 @@ done running mktexlsr.
 tlmgr.pl: package log updated: C:/Users/your_user_name/AppData/Roaming/TinyTeX/texmf-var/web2c/tlmgr.log
 ```
 
+As of 2024-03 you may have to also run this:
+
+```r
+tinytex::tlmgr_install('babel-french')
+tinytex::tlmgr_install('babel-english')
+```
+
+since tinytex appears to not be installing these packages when needed.
+
 If you get font errors during the latex step then re-generate your font maps by opening a terminal and typing `udpmap -sys`. Font errors typically look something like this:
 
 ```
