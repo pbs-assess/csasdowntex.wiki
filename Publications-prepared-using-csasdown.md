@@ -1,3 +1,5 @@
+Hebert, D., Layton, C., Brickman, D., and Galbraith, P.S. 2024. Physical Oceanographic Conditions on the Scotian Shelf and in the Gulf of Maine during 2023. Can. Tech. Rep. Hydrogr. Ocean Sci. 380: vi + 71 p.
+
 Command, R.J., Neves, B.M., Nozères, C., Hayes, V., Dinn, C., de Mendonça, S.N., Boulard, M., Lawton, P., Rodriguez, E., and Janes, J. 2024. In situ Image Guide to the Fauna of the Laurentian Channel Marine Protected Area. Can. Tech. Rep. Fish. Aquat. Sci. 3635: v + 178 p.
 
 Neves, B.M., Auger, V., Edinger, E., Lockhart, P., and Morrissey, C. 2023. Preparing for remotely operated vehicle (ROV) seafloor surveys: a descriptive checklist for ocean scientists and managers. Can. Tech. Rep. Fish. Aquat. Sci. 3578: ix + 37 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41212459.pdf)]
