@@ -30,8 +30,13 @@ Rep. Fish. Aquat. Sci. 3495:vi + 27 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/41060702.pdf)]
 [[GitHub repository](https://github.com/AtlanticR/reproducible-rap-report)]
 
+Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2022 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3624: viii+267p.
+[[English](https://science-catalogue.canada.ca/record=4125206~S6)]
+
 DFO. 2022. A data synopsis for British Columbia groundfish: 2021 data update. DFO Can.
 Sci. Advis. Sec. Sci. Resp. 2022/020. In press.
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_020-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_020-fra.html)]
 
 DFO. 2022. Population status update for the northern resident killer whale (*Orcinus orca*)
 in 2021. DFO Can. Sci. Advis. Sec. Sci. Resp. 2022/XX. In press.
