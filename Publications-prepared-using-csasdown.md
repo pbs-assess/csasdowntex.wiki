@@ -1,3 +1,7 @@
+Grandin, C.J., Anderson, S.C. and English, P.A. 2024. Arrowtooth Flounder (Atheresthes stomias)
+Stock Assessment for the West Coast of British Columbia in 2021. DFO Can. Sci. Advis. Sec.
+Res. Doc. 2024/071. v + 145 p.
+
 Hebert, D., Layton, C., Brickman, D., and Galbraith, P.S. 2024. Physical Oceanographic Conditions on the Scotian Shelf and in the Gulf of Maine during 2023. Can. Tech. Rep. Hydrogr. Ocean Sci. 380: vi + 71 p.
 
 Command, R.J., Neves, B.M., Nozères, C., Hayes, V., Dinn, C., de Mendonça, S.N., Boulard, M., Lawton, P., Rodriguez, E., and Janes, J. 2024. In situ Image Guide to the Fauna of the Laurentian Channel Marine Protected Area. Can. Tech. Rep. Fish. Aquat. Sci. 3635: v + 178 p.
