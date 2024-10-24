@@ -6,51 +6,51 @@ Res. Doc. 2024/071. v + 145 p.
 
 1. Command, R.J., Neves, B.M., Nozères, C., Hayes, V., Dinn, C., de Mendonça, S.N., Boulard, M., Lawton, P., Rodriguez, E., and Janes, J. 2024. In situ Image Guide to the Fauna of the Laurentian Channel Marine Protected Area. Can. Tech. Rep. Fish. Aquat. Sci. 3635: v + 178 p.
 
-Neves, B.M., Auger, V., Edinger, E., Lockhart, P., and Morrissey, C. 2023. Preparing for remotely operated vehicle (ROV) seafloor surveys: a descriptive checklist for ocean scientists and managers. Can. Tech. Rep. Fish. Aquat. Sci. 3578: ix + 37 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41212459.pdf)]
+1. Neves, B.M., Auger, V., Edinger, E., Lockhart, P., and Morrissey, C. 2023. Preparing for remotely operated vehicle (ROV) seafloor surveys: a descriptive checklist for ocean scientists and managers. Can. Tech. Rep. Fish. Aquat. Sci. 3578: ix + 37 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41212459.pdf)]
 
-Hebert, D., Layton, C., Brickman, D., and Galbraith, P.S. 2023. Physical Oceanographic Conditions on the Scotian Shelf and in the Gulf of Maine during 2022. Can. Tech. Rep. Hydrogr. Ocean Sci. 359: vi + 81 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-18-359-eng.pdf)]
+1. Hebert, D., Layton, C., Brickman, D., and Galbraith, P.S. 2023. Physical Oceanographic Conditions on the Scotian Shelf and in the Gulf of Maine during 2022. Can. Tech. Rep. Hydrogr. Ocean Sci. 359: vi + 81 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-18-359-eng.pdf)]
 
-Clay, S. and Devred, E. 2023. SOPhyE Satellite Data Processing Technical Report Series: 1.
+1. Clay, S. and Devred, E. 2023. SOPhyE Satellite Data Processing Technical Report Series: 1.
 Ocean Colour Satellite Intercalibration. Can. Tech. Rep. Fish. Aquat. Sci. 3560: vi + 42 p.
 [[English](https://publications.gc.ca/site/eng/9.926111/publication.html)]
 
-Ricard, D., Fishman, D., Rolland, N., Sylvain, F.-É., Turcotte, F. and Vergara, P. 2023. Validation
+1. Ricard, D., Fishman, D., Rolland, N., Sylvain, F.-É., Turcotte, F. and Vergara, P. 2023. Validation
 of the paired sets from the comparative fishing experiments conducted between *CCGS Teleost*
 and *CCGS Capt. Jacques Cartier* in the southern Gulf of St. Lawrence, September 2021 and
 2022. Can. Tech. Rep. Fish. Aquat. Sci. 3547: v + 274 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41115478.pdf)]
 
-Ricard, D., Gomez, C., Emberley, J., Regnier-McKellar, C. and Martin, R. 2022. Marine fish and
+1. Ricard, D., Gomez, C., Emberley, J., Regnier-McKellar, C. and Martin, R. 2022. Marine fish and
 invertebrate atlas: geographic distribution, population indices and environmental associations
 of marine species in the Scotian Shelf and Bay of Fundy derived from the annual Maritimes
 summer survey (1970-2020). Can. Tech. Rep. Fish. Aquat. Sci. 3498: viii + 192 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41066005.pdf)]
 [[GitHub repository](https://github.com/dfo-gulf-science/Maritimes-SUMMER-Atlas)]
 
-Stoyel, Q., Finnis, S., Gomez, C., Lazin, G., Daigle, R., Brager, L., Hamer, A., Smith,
+1. Stoyel, Q., Finnis, S., Gomez, C., Lazin, G., Daigle, R., Brager, L., Hamer, A., Smith,
 C., Beauchesne, D., Cazelles, K., Butler, S., 2022. An open, efficient, and transparent
 spatial reproducible reporting tool for data discovery and science advice. Can. Tech.
 Rep. Fish. Aquat. Sci. 3495:vi + 27 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/41060702.pdf)]
 [[GitHub repository](https://github.com/AtlanticR/reproducible-rap-report)]
 
-Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2022 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3624: viii+267p.
+1. Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2022 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3624: viii+267p.
 [[English](https://science-catalogue.canada.ca/record=4125206~S6)]
 
-DFO. 2022. A data synopsis for British Columbia groundfish: 2021 data update. DFO Can.
+1. DFO. 2022. A data synopsis for British Columbia groundfish: 2021 data update. DFO Can.
 Sci. Advis. Sec. Sci. Resp. 2022/020. In press.
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_020-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_020-fra.html)]
 
-DFO. 2022. Population status update for the northern resident killer whale (*Orcinus orca*)
+1. DFO. 2022. Population status update for the northern resident killer whale (*Orcinus orca*)
 in 2021. DFO Can. Sci. Advis. Sec. Sci. Resp. 2022/XX. In press.
 
-McMillan, C.J., Keppel, E.A., Spaven, L.D. and Doniol-Valcroze, T. 2022. Preliminary report on
+1. McMillan, C.J., Keppel, E.A., Spaven, L.D. and Doniol-Valcroze, T. 2022. Preliminary report on
 the seasonal abundance and distribution of cetaceans in the southern Salish Sea in response
 to TMX Recommendations 5 and 6 (Year 1). Can. Tech. Rep. Fish. Aquat. Sci. 3474: vi + 33 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/4105149x.pdf)]
 
-DFO. 2021. Stock status update with application of management procedures for
+1. DFO. 2021. Stock status update with application of management procedures for
 Pacific Herring (*Clupea pallasii*) in British Columbia:
 Status in 2021 and forecast for 2022.
 DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/039.
@@ -58,115 +58,115 @@ DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/039.
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_039-fra.html)]
 [[GitHub repository](https://github.com/pbs-assess/herringsr)]
 
-Asselin, N.C., Hanson, J.M., Ricard, D. and Rondeau, A. 2021. Methods and summary data
+1. Asselin, N.C., Hanson, J.M., Ricard, D. and Rondeau, A. 2021. Methods and summary data
 from the Northumberland Strait multi-species bottom trawl survey, 1999 to 2018.
 Can. Tech. Rep. Fish. Aquat. Sci. 3432: v + 118 p.
 [[English](http://waves-vagues.dfo-mpo.gc.ca/Library/40960730.pdf)]
 
-DFO. 2021. Update of indices of abundance to 2020 for Atlantic Cod (NAFO Div. 4T and
+1. DFO. 2021. Update of indices of abundance to 2020 for Atlantic Cod (NAFO Div. 4T and
 4Vn (November to April)) and American Plaice (NAFO Div. 4T) assessed and managed by
 DFO Gulf Region.
 DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/011.
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_011-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_011-fra.html)]
 
-DFO. 2021. Status Update of Pacifc Cod (*Gadus macrocephalus*) for West Coast Vancouver
+1. DFO. 2021. Status Update of Pacifc Cod (*Gadus macrocephalus*) for West Coast Vancouver
 Island (Area 3CD), and Hecate Strait and Queen Charlotte Sound (Area 5ABCD) in 2020.
 DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/002.
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_002-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_002-fra.html)]
 [[GitHub repository](https://github.com/pbs-assess/pacific-cod-2020)]
 
-DFO. 2021. Stock status update with application of management procedures for Pacific Herring
+1. DFO. 2021. Stock status update with application of management procedures for Pacific Herring
 (*Clupea pallasii*) in British Columbia: Status in 2020 and forecast for 2021. DFO Can. Sci.
 Advis. Sec. Sci. Resp. 2021/001.
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_001-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_001-fra.html)]
 
-Anderson, E.D., King, J.R., Zubowski, T.B. 2021. Ecosystem-Based Juvenile Pacific Salmon
+1. Anderson, E.D., King, J.R., Zubowski, T.B. 2021. Ecosystem-Based Juvenile Pacific Salmon
 (Oncorhynchus spp.) Trawl Survey off North East Vancouver Island, September 30 - October 8,
 2019. Can. Data Rep. Fish. Aquat. Sci. 1335: vi + 39 p.
 [[English](http://publications.gc.ca/site/eng/9.896590/publication.html)]
 
-Anderson, E.D., King, J.R. and Zubkowski, T.B. 2021. Ecosystem-Based Juvenile Pacific Salmon
+1. Anderson, E.D., King, J.R. and Zubkowski, T.B. 2021. Ecosystem-Based Juvenile Pacific Salmon
 (*Oncorhynchus* spp.) Survey on the North Coast of British Columbia, October 6-16, 2020. Can.
 Data Rep. Fish. Aquat. Sci. 1331: vi + 36 p.
 [[English](http://publications.gc.ca/site/eng/9.894954/publication.html)]
 
-Nephin, J., Jeffery, S., Thiess, M., Archer, S., Murdock, I., Boschen-Rose, J., and Dudas, S.
+1. Nephin, J., Jeffery, S., Thiess, M., Archer, S., Murdock, I., Boschen-Rose, J., and Dudas, S.
 2020. Methods and results from remotely operated vehicle (ROV) survey PAC2017-030:
 Exploring high and low current areas in the Salish Sea. Can. Tech. Rep. Fish. Aquat. Sci.
 3405: vi + 39 p.
 [[English](http://www.publications.gc.ca/site/eng/9.891774/publication.html)]
 
-Jackson, J.W., Head, E.J.H., Beazley, L.I. and Cogswell, A.T. 2021. Oceanographic monitoring
+1. Jackson, J.W., Head, E.J.H., Beazley, L.I. and Cogswell, A.T. 2021. Oceanographic monitoring
 of the Gully MPA – A synopsis of data collected by the Atlantic Zone Monitoring Program. Can.
 Tech. Rep. Hydrogr. Ocean Sci. 337: xiv + 87 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/41014984.pdf)]
 [[GitHub Repository](https://github.com/AtlanticR/reproducible-gully-report)]
 
-Obradovich, S.G., Hansen, S.C., Zhang, Z., MacNeill, S., Nichol, L.M., Rooper, C.N., St. Germain,
+1. Obradovich, S.G., Hansen, S.C., Zhang, Z., MacNeill, S., Nichol, L.M., Rooper, C.N., St. Germain,
 C., Curtis, D.L., Waddell, B.J., and Barton, L.L. 2020. Pre-COSEWIC review of DFO
 information on Northern Abalone (*Haliotis kamtschatkana*) along the Pacific Coast of Canada.
 DFO Can. Sci. Advis. Sec. Res. Doc. In press/nnn. iv + 74 p.
 
-Ouellette-Plante, J., Chabot, D., Nozères, C. et Bourdages, H. 2020. Régimes alimentaires de
+1. Ouellette-Plante, J., Chabot, D., Nozères, C. et Bourdages, H. 2020. Régimes alimentaires de
 poissons démersaux provenant des relevés écosystémiques du NGCC Teleost dans l’estuaire et le
 nord du golfe du Saint-Laurent, août 2015-2017. Rapp. tech. can. sci. halieut. aquat.
 3383: v + 124 p.
 [[French](https://waves-vagues.dfo-mpo.gc.ca/Library/40889191.pdf)]
 [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/40889178.pdf)]
 
-Holt, C.A., Freshwater, C., Holt, K., and Huang, A.-M. 2020. A quantitative tool for evaluating
+1. Holt, C.A., Freshwater, C., Holt, K., and Huang, A.-M. 2020. A quantitative tool for evaluating
 rebuilding plans for Pacific salmon. Can. Tech. Rep. Fish. Aquat. Sci. 3402: v + 26 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/40889385.pdf)]
 
-DFO. 2020. Population status update for the northern resident killer whale (*Orcinus Orca*)
+1. DFO. 2020. Population status update for the northern resident killer whale (*Orcinus Orca*)
 in 2019. DFO Can. Sci. Advis. Sec. Sci. Resp. 2020/040.
 [[English](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2020/2020_040-eng.html)]
 [[French](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2020/2020_040-fra.html)]
 
-Hansen, S.C., Obradovich, S.G., Rooper, C.N., Waddell, B.J., Nichol, L.M., MacNeill, S., and
+1. Hansen, S.C., Obradovich, S.G., Rooper, C.N., Waddell, B.J., Nichol, L.M., MacNeill, S., and
 Barton, L.L. 2020. Identifying variables for standardization of the Northern Abalone (Haliotis
 kamtschatkana) Index Site Surveys time series (1978-2018) based on survey methodology and
 environmental variability. Can. Tech. Rep. Fish. Aquat. Sci. 3330: vii + 110 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/40849296.pdf)]
 
-Boldt, J., Anderson, E., King, J., Dennis-Bohm, H., Zubkowski, T., and Flostrand, L. 2020.
+1. Boldt, J., Anderson, E., King, J., Dennis-Bohm, H., Zubkowski, T., and Flostrand, L. 2020.
 Integrated Pelagic Ecosystem Survey on the Vancouver Island Continental Shelf, June 15 -
 July 15, 2019. Can. Tech. Rep. Fish. Aquat. Sci. 3339: vii + 85 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/40843476.pdf)]
 
-Lacko, L.C. and Acheson, S.M. and Connors, B.M. 2020. Summary of the Annual 2018 and 2019
+1. Lacko, L.C. and Acheson, S.M. and Connors, B.M. 2020. Summary of the Annual 2018 and 2019
 Sablefish (*Anoplopoma fimbria*) Trap Surveys, October 9 - November 19, 2018 and October 8 -
 November 25, 2019. Can. Tech. Rep. Fish. Aquat. Sci. nnn: viii + 63 p.
 [[GitHub Repository](https://github.com/sabledata/surveyreport)]
 
-DFO. 2020. Evaluating the robustness of candidate management procedures in the BC Sablefish
+1. DFO. 2020. Evaluating the robustness of candidate management procedures in the BC Sablefish
 (*Anoplopoma fibria*) fishery for 2019-2020. DFO Can. Sci. Advis. Sec. Sci. Resp. 2020/025.
 [[GitHub Repository](https://github.com/samueldnj/SablefishSR2019)]
 
-Haggarty, D.R., Huynh, Q.C., Forrest, R.E., Anderson, S.C., Bresch, M.J., Keppel, E.A. In press.
+1. Haggarty, D.R., Huynh, Q.C., Forrest, R.E., Anderson, S.C., Bresch, M.J., Keppel, E.A. In press.
 Evaluation of potential rebuilding strategies for Inside Yelloweye Rockﬁsh (*Sebastes ruberrimus*)
 in British Columbia. DFO Can. Sci. Advis. Sec. Res. Doc. Accepted at Regional Peer Review
 meeting in June 2020. v + 135 p.
 [[GitHub repository](https://github.com/pbs-assess/yelloweye-inside)]
 
-Anderson, S.C., Forrest, R.E., Huynh, Q.C., Keppel, E.A. 2021. A management procedure
+1. Anderson, S.C., Forrest, R.E., Huynh, Q.C., Keppel, E.A. 2021. A management procedure
 framework for groundﬁsh in British Columbia. DFO Can. Sci. Advis. Sec. Res. Doc.
 2021/007.
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_007-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_007-fra.html)]
 [[GitHub repository](https://github.com/pbs-assess/gfmp)]
 
-DFO. 2020. Stock status update with application of management procedures for Pacific Herring
+1. DFO. 2020. Stock status update with application of management procedures for Pacific Herring
 (*Clupea pallasii*) in British Columbia: Status in 2019 and forecast for 2020. DFO Can. Sci.
 Advis. Sec. Sci. Resp. 2020/004.
 [[English](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2020/2020_004-eng.html)]
 [[French](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2020/2020_004-fra.html)]
 [[GitHub repository](https://github.com/pbs-assess/herringsr)]
 
-Forrest, R.E., Anderson, S.C., Grandin, C.J., and Paul J. Starr. In press. Assessment of
+1. Forrest, R.E., Anderson, S.C., Grandin, C.J., and Paul J. Starr. In press. Assessment of
 Pacific Cod (*Gadus macrocephalus*) for Hecate Strait and Queen Charlotte Sound (Area 5ABCD), and
 West Coast Vancouver Island (Area 3CD) in 2018. DFO Can. Sci. Advis. Sec. Res. Doc.
 2020/070 iv + 204 p.
@@ -174,13 +174,13 @@ West Coast Vancouver Island (Area 3CD) in 2018. DFO Can. Sci. Advis. Sec. Res. D
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2020/2020_070-fra.html)].
 [[GitHub repository](https://github.com/pbs-assess/pacific-cod-2018)]
 
-Swain, D.P., Ricard, D., Rolland, N., and Aubry, É. 2019. Assessment of the southern Gulf of
+1. Swain, D.P., Ricard, D., Rolland, N., and Aubry, É. 2019. Assessment of the southern Gulf of
 St. Lawrence Atlantic Cod (*Gadus morhua*) stock of NAFO Div. 4T and 4Vn (November to
 April), March 2019. DFO Can. Sci. Advis. Sec. Res. Doc. 2019/038. iv + 105 p.
 [[English](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2019/2019_038-eng.html)]
 [[French](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2019/2019_038-fra.html)]
 
-Anderson, S.C., Keppel, E.A., Edwards, A.M. 2019. A reproducible data synopsis for over 100 species
+1. Anderson, S.C., Keppel, E.A., Edwards, A.M. 2019. A reproducible data synopsis for over 100 species
 of British Columbia groundfish. DFO Can. Sci. Advis. Sec.
 Res. Doc. 2019/041. vii + 321 p.
 [[English](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2019/2019_041-eng.html)]
