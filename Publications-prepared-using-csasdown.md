@@ -1,4 +1,8 @@
+1. Dunic, J.C. and Anderson, S.C. 2025. Assessing the quality of groundfish population indices derived from the small-mesh multi-species bottom trawl survey. Can. Tech. Rep. Fish. Aquat. Sci. 3667: v + 40 p. [[English](https://doi.org/10.60825/rjyz-8w29)]
+
 1. Anderson, S.C., Huynh, Q.C., Davidson, L.N.K., King, J.R. 2025. Pacific Spiny Dogfish (*Squalus suckleyi*) Population Modelling for Outside Waters of British Columbia in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + 184. In press.
+
+1. Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2023 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3641: viii + 262 p. [[English](https://doi.org/10.60825/aevx-nb49)]
 
 1. Grandin, C.J., Anderson, S.C. and English, P.A. 2024. Arrowtooth Flounder (*Atheresthes stomias*)
 Stock Assessment for the West Coast of British Columbia in 2021. DFO Can. Sci. Advis. Sec.
@@ -7,6 +11,9 @@ Res. Doc. 2024/071. v + 145 p.
 1. Hebert, D., Layton, C., Brickman, D., and Galbraith, P.S. 2024. Physical Oceanographic Conditions on the Scotian Shelf and in the Gulf of Maine during 2023. Can. Tech. Rep. Hydrogr. Ocean Sci. 380: vi + 71 p.
 
 1. Command, R.J., Neves, B.M., Nozères, C., Hayes, V., Dinn, C., de Mendonça, S.N., Boulard, M., Lawton, P., Rodriguez, E., and Janes, J. 2024. In situ Image Guide to the Fauna of the Laurentian Channel Marine Protected Area. Can. Tech. Rep. Fish. Aquat. Sci. 3635: v + 178 p.
+
+1. DFO. 2023. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in
+2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/031. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-fra.html)]
 
 1. Neves, B.M., Auger, V., Edinger, E., Lockhart, P., and Morrissey, C. 2023. Preparing for remotely operated vehicle (ROV) seafloor surveys: a descriptive checklist for ocean scientists and managers. Can. Tech. Rep. Fish. Aquat. Sci. 3578: ix + 37 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41212459.pdf)]
 
@@ -44,8 +51,8 @@ Sci. Advis. Sec. Sci. Resp. 2022/020. In press.
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_020-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_020-fra.html)]
 
-1. DFO. 2022. Population status update for the northern resident killer whale (*Orcinus orca*)
-in 2021. DFO Can. Sci. Advis. Sec. Sci. Resp. 2022/XX. In press.
+1. DFO. 2022. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in
+2021. DFO Can. Sci. Advis. Sec. Sci. Resp. 2022/027. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_027-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_027-fra.html)]
 
 1. McMillan, C.J., Keppel, E.A., Spaven, L.D. and Doniol-Valcroze, T. 2022. Preliminary report on
 the seasonal abundance and distribution of cetaceans in the southern Salish Sea in response
