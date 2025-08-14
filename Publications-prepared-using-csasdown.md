@@ -1,4 +1,6 @@
-1. Grandin, C.J., Anderson, S.C. and English, P.A. 2024. Arrowtooth Flounder (Atheresthes stomias)
+1. Anderson, S.C., Huynh, Q.C., Davidson, L.N.K., King, J.R. 2025. Pacific Spiny Dogfish (*Squalus suckleyi*) Population Modelling for Outside Waters of British Columbia in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + 184. In press.
+
+1. Grandin, C.J., Anderson, S.C. and English, P.A. 2024. Arrowtooth Flounder (*Atheresthes stomias*)
 Stock Assessment for the West Coast of British Columbia in 2021. DFO Can. Sci. Advis. Sec.
 Res. Doc. 2024/071. v + 145 p.
 
