@@ -115,10 +115,7 @@ Advis. Sec. Sci. Resp. 2021/001.
 Data Rep. Fish. Aquat. Sci. 1331: vi + 36 p.
 [[English](http://publications.gc.ca/site/eng/9.894954/publication.html)]
 
-1. Nephin, J., Jeffery, S., Thiess, M., Archer, S., Murdock, I., Boschen-Rose, J., and Dudas, S.
-2020. Methods and results from remotely operated vehicle (ROV) survey PAC2017-030:
-Exploring high and low current areas in the Salish Sea. Can. Tech. Rep. Fish. Aquat. Sci.
-3405: vi + 39 p.
+1. Nephin, J., Jeffery, S., Thiess, M., Archer, S., Murdock, I., Boschen-Rose, J., and Dudas, S. 2020. Methods and results from remotely operated vehicle (ROV) survey PAC2017-030: Exploring high and low current areas in the Salish Sea. Can. Tech. Rep. Fish. Aquat. Sci. 3405: vi + 39 p.
 [[English](http://www.publications.gc.ca/site/eng/9.891774/publication.html)]
 
 1. Jackson, J.W., Head, E.J.H., Beazley, L.I. and Cogswell, A.T. 2021. Oceanographic monitoring
