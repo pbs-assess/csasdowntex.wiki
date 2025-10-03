@@ -1,3 +1,8 @@
+1. DFO. 2025. Gulf of St. Lawrence NAFO Division 4T American Plaice (Hippoglossoides platessoides), Winter Flounder (Pseudopleuronectes americanus), Yellowtail Flounder (Limanda ferruginea) and 4RST Witch Flounder (Glyptocephalus cynoglossus) Stock Indicators to 2024. DFO
+Can. Sci. Advis. Sec. Sci. Resp. 2025/010. 
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_010-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_010-fra.html)]
+
 1. DFO. NAFO Divisions 2J3KL Northern Cod (*Gadus morhua*) Stock Assessment to 2025. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. In press.
 
 1. Regular, P.M., Skanes, K., Kumar, R., Rideout, R.M., Novaczek, E., Hatefi, F., Gregory, R.S., Koen-Alonso, M., and Dwyer, K.S. Assessment of the Northern Cod (*Gadus morhua*) stock in NAFO Divisions 2J3KL in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + xx p. In press.
