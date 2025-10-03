@@ -1,4 +1,4 @@
-1. Ricard, D., Rolland, N., Surette, T., and Vergara, P. 2025. The gulf R package: quality assurance and quality control of presence, abundance and biomass indices derived from the annual September ecosystem survey of the southern Gulf of St. Lawrence (1971-2021). Can. Tech. Rep. Fish. Aquat. Sci. 3682: vi + 137 p.
+1. Ricard, D., Rolland, N., Surette, T., and Vergara, P. 2025. The *gulf* R package: quality assurance and quality control of presence, abundance and biomass indices derived from the annual September ecosystem survey of the southern Gulf of St. Lawrence (1971-2021). Can. Tech. Rep. Fish. Aquat. Sci. 3682: vi + 137 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41281524.pdf)]
 
 1. DFO. 2025. Gulf of St. Lawrence NAFO Division 4T American Plaice (*Hippoglossoides platessoides*), Winter Flounder (*Pseudopleuronectes americanus*), Yellowtail Flounder (*Limanda ferruginea*) and 4RST Witch Flounder (*Glyptocephalus cynoglossus*) Stock Indicators to 2024. DFO
