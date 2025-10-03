@@ -1,4 +1,4 @@
-1. DFO. 2025. Gulf of St. Lawrence NAFO Division 4T American Plaice (Hippoglossoides platessoides), Winter Flounder (Pseudopleuronectes americanus), Yellowtail Flounder (Limanda ferruginea) and 4RST Witch Flounder (Glyptocephalus cynoglossus) Stock Indicators to 2024. DFO
+1. DFO. 2025. Gulf of St. Lawrence NAFO Division 4T American Plaice (*Hippoglossoides platessoides*), Winter Flounder (*Pseudopleuronectes americanus*), Yellowtail Flounder (*Limanda ferruginea*) and 4RST Witch Flounder (*Glyptocephalus cynoglossus*) Stock Indicators to 2024. DFO
 Can. Sci. Advis. Sec. Sci. Resp. 2025/010. 
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_010-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_010-fra.html)]
@@ -22,6 +22,10 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 1. Regular, P.M. 2025. Extending the Northern Cod (*Gadus morhua*) Assessment Model - Part III: Revisiting the Limit Reference Point. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/019. iv + 5 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294270.pdf)][[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294294.pdf)]
 
 1. DFO. 2024. NAFO Divisions 2J3KL Northern Cod (*Gadus morhua*) Stock Assessment to 2024. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. 2024/049. [[English](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-eng.pdf)][[French](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-fra.pdf)]
+
+1. DFO. 2024. Southern Gulf of St. Lawrence, NAFO Division 4T-4VN (November-April), Atlantic Cod (*Gadus morhua*) Stock Assessment to 2023. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. 2024/026. 
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/SAR-AS/2024/2024_026-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/SAR-AS/2024/2024_026-fra.html)]
 
 1. Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2023 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3641: viii + 262 p. [[English](https://doi.org/10.60825/aevx-nb49)]
 
