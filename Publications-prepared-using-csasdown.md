@@ -74,6 +74,10 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 1. McMillan, C.J., Keppel, E.A., Spaven, L.D. and Doniol-Valcroze, T. 2022. Preliminary report on the seasonal abundance and distribution of cetaceans in the southern Salish Sea in response to TMX Recommendations 5 and 6 (Year 1). Can. Tech. Rep. Fish. Aquat. Sci. 3474: vi + 33 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/4105149x.pdf)]
 
+1. Ricard, D. 2022. Assessment of Witch Flounder (*Glyptocephalus cynoglossus*) in the Gulf of St. Lawrence (NAFO Divisions 4RST), March 2022. DFO Can. Sci. Advis. Sec. Res. Doc. 2022/054: v + 125 p. 
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2022/2022_054-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2022/2022_054-fra.html)]
+
 1. DFO. 2021. Population status update for the northern resident killer whale (*Orcinus orca*) in 2020. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/030. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-fra.html)]
 
 1. DFO. 2021. Stock status update with application of management procedures for Pacific Herring (*Clupea pallasii*) in British Columbia: Status in 2021 and forecast for 2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/039.
