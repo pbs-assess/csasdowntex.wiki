@@ -87,6 +87,10 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2022/2022_054-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2022/2022_054-fra.html)]
 
+1. Rolland, N., Swain, D., and Ricard, D. 2022. The Status of Yellowtail Flounder (*Limanda ferruginea*) in NAFO Division 4T to 2020. DFO Can. Sci. Advis. Sec. Res. Doc. 2022/041: v + 82 p. 
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2022/2022_041-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2022/2022_041-fra.html)]
+
 1. DFO. 2021. Population status update for the northern resident killer whale (*Orcinus orca*) in 2020. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/030. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-fra.html)]
 
 1. DFO. 2021. Stock status update with application of management procedures for Pacific Herring (*Clupea pallasii*) in British Columbia: Status in 2021 and forecast for 2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/039.
