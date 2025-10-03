@@ -30,6 +30,8 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 
 1. Command, R.J., Neves, B.M., Nozères, C., Hayes, V., Dinn, C., de Mendonça, S.N., Boulard, M., Lawton, P., Rodriguez, E., and Janes, J. 2024. In situ Image Guide to the Fauna of the Laurentian Channel Marine Protected Area. Can. Tech. Rep. Fish. Aquat. Sci. 3635: v + 178 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/4125711x.pdf)]
 
+1. Darcy, A., Nozères, C., Ricard, D., Roberston, K., and Sylvain, F.-É. (2024). Identification guide for commonly encountered prey items found in stomach contents of Northwest Atlantic marine fishes. Technical Report 3591: vii + 172 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41227165.pdf)]
+
 1. DFO. 2023. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in
 2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/031. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-fra.html)]
 
