@@ -29,6 +29,9 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2023 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3641: viii + 262 p. [[English](https://doi.org/10.60825/aevx-nb49)]
 
+1. Ricard, D., Fishman, D., Beazley, L., Boivin, B., Emberley, J., Martin, R., Rolland, N., Sean-Fortin, D., Stoyel, Q., and Vergara, P. 2024. Design goals, technical implementation and practical use of another data entry system (Andes). Can. Tech. Rep. Fish. Aquat. Sci. 3621: vi + 48 p. 
+[[English](https://publications.gc.ca/collections/collection_2024/mpo-dfo/Fs97-6-3621-eng.pdf)]
+
 1. Grandin, C.J., Anderson, S.C. and English, P.A. 2024. Arrowtooth Flounder (*Atheresthes stomias*)
 Stock Assessment for the West Coast of British Columbia in 2021. DFO Can. Sci. Advis. Sec.
 Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/SAR-AS/2023/2023_042-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/SAR-AS/2023/2023_042-fra.html)]
@@ -38,6 +41,9 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 1. Huynh, Q.C., Siegle, M.R., and Haggarty, D.R. 2024. Application of the Management Procedure Framework for Inside Quillback Rockfish (*Sebastes maliger*) in British Columbia in 2021. DFO Can. Sci. Advis. Sec. Res. Doc. 2024/017. iv + 157 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_017-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_017-fra.html)]
 
 1. Command, R.J., Neves, B.M., Nozères, C., Hayes, V., Dinn, C., de Mendonça, S.N., Boulard, M., Lawton, P., Rodriguez, E., and Janes, J. 2024. In situ Image Guide to the Fauna of the Laurentian Channel Marine Protected Area. Can. Tech. Rep. Fish. Aquat. Sci. 3635: v + 178 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/4125711x.pdf)]
+
+1. Ricard, D., Comeau, P., Adamack, A., Burbank, J., Daigle, A., Debertin, A., Emond, K., Loewen, T., Perreault, A., Puncher, G., Robertson, K., Rolland, N., Schofield, M., Smith, A., Sylvain, F.-´E., and Wischniowski, S. 2024. Proceedings of the Technical Expertise in Stock Assessment (TESA) national workshop on ‘Best practices in age estimation’, 31 January to 02 February 2023 in Moncton, New Brunswick. Can. Tech. Rep. Fish. Aquat. Sci. 3609: v + 27 p. 
+[[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41238308.pdf)]
 
 1. Darcy, A., Nozères, C., Ricard, D., Roberston, K., and Sylvain, F.-É. 2024. Identification guide for commonly encountered prey items found in stomach contents of Northwest Atlantic marine fishes. Technical Report 3591: vii + 172 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41227165.pdf)]
 
