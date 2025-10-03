@@ -129,7 +129,9 @@ DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/011.
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_007-fra.html)]
 [[GitHub repository](https://github.com/pbs-assess/gfmp)]
 
-1. DFO. 2020. Updated indices of abundance to 2019 for Winter Flounder from NAFO Div. 4T, Witch Flounder from NAFO Divs. 4RST and White Hake from NAFO Div. 4T. DFO Can. Sci. Advis. Sec. Sci. Resp. 2020/008. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2020/2020_008-eng.html)]
+1. DFO. 2020. Updated indices of abundance to 2019 for Winter Flounder from NAFO Div. 4T, Witch Flounder from NAFO Divs. 4RST and White Hake from NAFO Div. 4T. DFO Can. Sci. Advis. Sec. Sci. Resp. 2020/008. 
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2020/2020_008-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2020/2020_008-fra.html)]
 
 1. DFO. 2020. Stock status update with application of management procedures for Pacific Herring (*Clupea pallasii*) in British Columbia: Status in 2019 and forecast for 2020. DFO Can. Sci. Advis. Sec. Sci. Resp. 2020/004.
 [[English](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2020/2020_004-eng.html)]
