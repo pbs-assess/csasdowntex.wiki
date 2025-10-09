@@ -1,3 +1,7 @@
+1. Holt, C.A., Holt, K., Warkentin, L., Wor, C., Connors, B., Grant, S., Huang, A.-M., and Marentette, J. 2023. Guidelines for Defining Limit Reference Points for Pacific Salmon Stock Management Units. DFO Can. Sci. Advis. Sec. Res. Doc. 2023/009. iv + 66 p.
+[[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41195218.pdf)]
+[[GitHub repository](https://github.com/[Pacific-salmon-assess/SalmonLRP_csasdown](https://github.com/Pacific-salmon-assess/SalmonLRP_csasdown)]
+
 1. Ricard, D., Rolland, N., Surette, T., and Vergara, P. 2025. The *gulf* R package: quality assurance and quality control of presence, abundance and biomass indices derived from the annual September ecosystem survey of the southern Gulf of St. Lawrence (1971-2021). Can. Tech. Rep. Fish. Aquat. Sci. 3682: vi + 137 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41281524.pdf)]
 
