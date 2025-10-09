@@ -10,6 +10,8 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. Regular, P.M., Skanes, K., Kumar, R., Rideout, R.M., Novaczek, E., Hatefi, F., Gregory, R.S., Koen-Alonso, M., and Dwyer, K.S. Assessment of the Northern Cod (*Gadus morhua*) stock in NAFO Divisions 2J3KL in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + xx p. In press.
 
+1. DFO. 2025. Application of the British Columbia Sablefish (Anoplopoma fimbria) Management Procedure for the 2025-26 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/018. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41293903.pdf)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_018-fra.pdf)] 
+
 1. Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2023 data update. Can. Tech. Rep. Fish. Aquat. Sci. In press: viii + 263 p.
 
 1. Anderson, S.C., Huynh, Q.C., Davidson, L.N.K., King, J.R. 2025. Pacific Spiny Dogfish (*Squalus suckleyi*) Population Modelling for Outside Waters of British Columbia in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + 184. In press.
