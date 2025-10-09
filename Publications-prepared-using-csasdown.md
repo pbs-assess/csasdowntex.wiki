@@ -1,3 +1,5 @@
+1. DFO. 2025. An Investigation of Ageing Requirements to Support the British Columbia Sablefish (Anoplopoma fimbria) Operating Model. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/013. In press.
+
 1. Ricard, D., Rolland, N., Surette, T., and Vergara, P. 2025. The *gulf* R package: quality assurance and quality control of presence, abundance and biomass indices derived from the annual September ecosystem survey of the southern Gulf of St. Lawrence (1971-2021). Can. Tech. Rep. Fish. Aquat. Sci. 3682: vi + 137 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41281524.pdf)]
 
