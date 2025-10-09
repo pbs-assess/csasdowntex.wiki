@@ -58,6 +58,7 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 
 1. Holt, K.R., Holt, C.A., Warkentin, L., Wor, C., Davis, B., Arbeider, M., Bokvist, J., Crowley, S., Grant, S., Luedke, W., McHugh, D., Picco, C., and Van Will, P. 2023. Case Study Applications of LRP Estimation Methods to Pacific Salmon Stock Management Units. DFO Can. Sci. Advis. Sec. Res. Doc. 2023/010. iv + 129 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41195255.pdf)]
+[[French](https://publications.gc.ca/collections/collection_2023/mpo-dfo/fs70-5/Fs70-5-2023-010-fra.pdf)]
 [[GitHub repository](https://github.com/Pacific-salmon-assess/SalmonLRP_csasdown)]
 
 1. DFO. 2023. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in 2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/031. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-fra.html)]
