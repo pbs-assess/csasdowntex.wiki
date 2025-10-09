@@ -79,7 +79,9 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 1. Ricard, D., Fishman, D., Rolland, N., Sylvain, F.-É., Turcotte, F. and Vergara, P. 2023. Validation of the paired sets from the comparative fishing experiments conducted between *CCGS Teleost* and *CCGS Capt. Jacques Cartier* in the southern Gulf of St. Lawrence, September 2021 and 2022. Can. Tech. Rep. Fish. Aquat. Sci. 3547: v + 274 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41115478.pdf)]
 
-1. DFO. 2023. Application of the British Columbia Sablefish (Anoplopoma fimbria) Management Procedure for the 2023-24 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/009. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41203938.pdf), [French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41201024.pdf)]
+1. DFO. 2023. Application of the British Columbia Sablefish (Anoplopoma fimbria) Management Procedure for the 2023-24 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/009. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41203938.pdf)] [[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41201024.pdf)]
+
+1. Lacko, L.C., Acheson, S.M. and Holt, K.R. 2023. Summary of the annual 2021 Sablefish (Anoplopoma fimbria) trap survey, October 6 - November 21, 2021. Can. Tech. Rep. Fish. Aquat. Sci. 3530: vii + 48 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-6-3530-eng.pdf)]
 
 1. Ricard, D., Gomez, C., Emberley, J., Regnier-McKellar, C. and Martin, R. 2022. Marine fish and invertebrate atlas: geographic distribution, population indices and environmental associations of marine species in the Scotian Shelf and Bay of Fundy derived from the annual Maritimes summer survey (1970-2020). Can. Tech. Rep. Fish. Aquat. Sci. 3498: viii + 192 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41066005.pdf)]
@@ -108,6 +110,8 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 1. Rolland, N., Swain, D., and Ricard, D. 2022. The Status of Yellowtail Flounder (*Limanda ferruginea*) in NAFO Division 4T to 2020. DFO Can. Sci. Advis. Sec. Res. Doc. 2022/041: v + 82 p. 
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2022/2022_041-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2022/2022_041-fra.html)]
+
+1. Lacko, L.C., Acheson, S.M. and Connors, B.M. 2021. Summary of the annual 2020 sablefish (Anoplopoma fimbria) trap survey, October 7 - November 21, 2020. Can. Tech. Rep. Fish. Aquat. Sci. 3431: vi + 50 p. [[English](https://publications.gc.ca/collections/collection_2021/mpo-dfo/Fs97-6-3431-eng.pdf)]
 
 1. DFO. 2021. Population status update for the northern resident killer whale (*Orcinus orca*) in 2020. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/030. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-fra.html)]
 
