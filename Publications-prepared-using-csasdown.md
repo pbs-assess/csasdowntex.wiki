@@ -52,7 +52,7 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 
 1. Holt, C.A., Holt, K., Warkentin, L., Wor, C., Connors, B., Grant, S., Huang, A.-M., and Marentette, J. 2023. Guidelines for Defining Limit Reference Points for Pacific Salmon Stock Management Units. DFO Can. Sci. Advis. Sec. Res. Doc. 2023/009. iv + 66 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41195218.pdf)]
-[[GitHub repository](https://github.com/[Pacific-salmon-assess/SalmonLRP_csasdown](https://github.com/Pacific-salmon-assess/SalmonLRP_csasdown)]
+[[GitHub repository](https://github.com/Pacific-salmon-assess/SalmonLRP_csasdown)]
 
 1. DFO. 2023. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in 2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/031. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-fra.html)]
 
