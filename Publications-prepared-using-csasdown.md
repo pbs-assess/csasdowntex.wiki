@@ -24,6 +24,8 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. Regular, P.M. 2025. Extending the Northern Cod (*Gadus morhua*) Assessment Model - Part III: Revisiting the Limit Reference Point. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/019. iv + 5 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294270.pdf)][[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294294.pdf)]
 
+1. Johnson, S.D.N., Cox, S.P., Holt, K.R., Lacko, L.C., Kronlund, A.R. and Rooper, C.N. 2025. Stock Status and Management Procedure Performance for the BC Sablefish (Anoplopoma fimbria) Fishery for 2022/23. DFO Can. Sci. Advis. Sec. Res. Doc. 2024/072. iv + 132 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41279281.pdf)][[French](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-5/Fs70-5-2024-072-fra.pdf)]
+
 1. DFO. 2024. NAFO Divisions 2J3KL Northern Cod (*Gadus morhua*) Stock Assessment to 2024. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. 2024/049. [[English](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-eng.pdf)][[French](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-fra.pdf)]
 
 1. DFO. 2024. Southern Gulf of St. Lawrence, NAFO Division 4T-4VN (November-April), Atlantic Cod (*Gadus morhua*) Stock Assessment to 2023. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. 2024/026. 
@@ -52,6 +54,10 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 
 1. Holt, C.A., Holt, K., Warkentin, L., Wor, C., Connors, B., Grant, S., Huang, A.-M., and Marentette, J. 2023. Guidelines for Defining Limit Reference Points for Pacific Salmon Stock Management Units. DFO Can. Sci. Advis. Sec. Res. Doc. 2023/009. iv + 66 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41195218.pdf)]
+[[GitHub repository](https://github.com/Pacific-salmon-assess/SalmonLRP_csasdown)]
+
+1. Holt, K.R., Holt, C.A., Warkentin, L., Wor, C., Davis, B., Arbeider, M., Bokvist, J., Crowley, S., Grant, S., Luedke, W., McHugh, D., Picco, C., and Van Will, P. 2023. Case Study Applications of LRP Estimation Methods to Pacific Salmon Stock Management Units. DFO Can. Sci. Advis. Sec. Res. Doc. 2023/010. iv + 129 p.
+[[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41195255.pdf)]
 [[GitHub repository](https://github.com/Pacific-salmon-assess/SalmonLRP_csasdown)]
 
 1. DFO. 2023. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in 2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/031. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-fra.html)]
