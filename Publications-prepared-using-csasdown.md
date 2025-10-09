@@ -18,7 +18,7 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. Dunic, J.C. and Anderson, S.C. 2025. Assessing the quality of groundfish population indices derived from the small-mesh multi-species bottom trawl survey. Can. Tech. Rep. Fish. Aquat. Sci. 3667: v + 40 p. [[English](https://doi.org/10.60825/rjyz-8w29)]
 
-1. Huynh, Q.C., Siegle, M.R., and Haggarty, D.R. 2025. Application of the Management Procedure Framework for Outside Quillback Rockfsh (*Sebastes maliger*) in British Columbia in 2021. DFO Can. Sci. Advis. Sec. Res. Doc. 2024/028. iv + 201 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_028-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_028-fra.html)] 
+1. Huynh, Q.C., Siegle, M.R., and Haggarty, D.R. 2025. Application of the Management Procedure Framework for Outside Quillback Rockfish (*Sebastes maliger*) in British Columbia in 2021. DFO Can. Sci. Advis. Sec. Res. Doc. 2024/028. iv + 201 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_028-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_028-fra.html)] 
 
 1. Regular, P.M., Robertson, G.J., Kumar, R., Varkey, D.A., Gregory, R.S., Lewis, R.S., Skanes, K., Gullage, N., Koen-Alonso, M., and Dwyer, K.S. 2025. Extending the Northern Cod (*Gadus morhua*) Assessment Model - Part I: Bridging Gaps with Additional Data and Model Variations. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/034. iv + 79 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294166.pdf)][[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/4129418x.pdf)]
 
@@ -56,7 +56,7 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 
 1. Hardy, S.M., Lacko, L.C. and Holt, K.R. 2024. Summary of the 2022 British Columbia Sablefish (Anoplopoma fimbria) trap survey, October 3–November 19, 2022. Can. Tech. Rep. Fish. Aquat. Sci. 3625: vii + 55 p. [[English](https://publications.gc.ca/collections/collection_2024/mpo-dfo/Fs97-6-3625-eng.pdf)]
 
-1. DFO. 2024. Application of the British Columbia Sablefsh (Anoplopoma fmbria) Management Procedure for the 2024-25 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/013. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41244072.pdf)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_013-fra.pdf)]
+1. DFO. 2024. Application of the British Columbia Sablefish (Anoplopoma fimbria) Management Procedure for the 2024-25 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/013. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41244072.pdf)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_013-fra.pdf)]
 
 1. Holt, C.A., Holt, K., Warkentin, L., Wor, C., Connors, B., Grant, S., Huang, A.-M., and Marentette, J. 2023. Guidelines for Defining Limit Reference Points for Pacific Salmon Stock Management Units. DFO Can. Sci. Advis. Sec. Res. Doc. 2023/009. iv + 66 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41195218.pdf)]
@@ -82,6 +82,9 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 1. DFO. 2023. Application of the British Columbia Sablefish (Anoplopoma fimbria) Management Procedure for the 2023-24 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/009. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41203938.pdf)] [[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41201024.pdf)]
 
 1. Lacko, L.C., Acheson, S.M. and Holt, K.R. 2023. Summary of the annual 2021 Sablefish (Anoplopoma fimbria) trap survey, October 6 - November 21, 2021. Can. Tech. Rep. Fish. Aquat. Sci. 3530: vii + 48 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-6-3530-eng.pdf)]
+
+1. Lacko, L.C., Temple, K.L., Holt, K.R., Supernault, J.K., Kronlund, A.R., Wyeth, M.R., and Connors, B.M. 2023. Development of methods in support of a head-only sampling program for Sablefish (Anoplopoma fimbria) in British Columbia. Can. Tech. Rep. Fish. Aquat. Sci. 3580:
+vi + 19 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-6-3580-eng.pdf)]
 
 1. Ricard, D., Gomez, C., Emberley, J., Regnier-McKellar, C. and Martin, R. 2022. Marine fish and invertebrate atlas: geographic distribution, population indices and environmental associations of marine species in the Scotian Shelf and Bay of Fundy derived from the annual Maritimes summer survey (1970-2020). Can. Tech. Rep. Fish. Aquat. Sci. 3498: viii + 192 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41066005.pdf)]
