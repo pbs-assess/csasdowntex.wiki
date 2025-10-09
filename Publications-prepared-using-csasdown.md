@@ -50,8 +50,7 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 
 1. Darcy, A., Nozères, C., Ricard, D., Roberston, K., and Sylvain, F.-É. 2024. Identification guide for commonly encountered prey items found in stomach contents of Northwest Atlantic marine fishes. Technical Report 3591: vii + 172 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41227165.pdf)]
 
-1. DFO. 2023. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in
-2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/031. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-fra.html)]
+1. DFO. 2023. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in 2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/031. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-fra.html)]
 
 1. Neves, B.M., Auger, V., Edinger, E., Lockhart, P., and Morrissey, C. 2023. Preparing for remotely operated vehicle (ROV) seafloor surveys: a descriptive checklist for ocean scientists and managers. Can. Tech. Rep. Fish. Aquat. Sci. 3578: ix + 37 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41212459.pdf)]
 
