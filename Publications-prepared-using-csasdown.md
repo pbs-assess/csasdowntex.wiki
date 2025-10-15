@@ -1,4 +1,4 @@
-1. DFO. 2025. An Investigation of Ageing Requirements to Support the British Columbia Sablefish (Anoplopoma fimbria) Operating Model. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/013. In press.
+1. DFO. 2025. An Investigation of Ageing Requirements to Support the British Columbia Sablefish (*Anoplopoma fimbria*) Operating Model. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/013. In press.
 
 1. Ricard, D., Rolland, N., Surette, T., and Vergara, P. 2025. The *gulf* R package: quality assurance and quality control of presence, abundance and biomass indices derived from the annual September ecosystem survey of the southern Gulf of St. Lawrence (1971-2021). Can. Tech. Rep. Fish. Aquat. Sci. 3682: vi + 137 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41281524.pdf)]
@@ -12,9 +12,7 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. Regular, P.M., Skanes, K., Kumar, R., Rideout, R.M., Novaczek, E., Hatefi, F., Gregory, R.S., Koen-Alonso, M., and Dwyer, K.S. Assessment of the Northern Cod (*Gadus morhua*) stock in NAFO Divisions 2J3KL in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + xx p. In press.
 
-1. DFO. 2025. Application of the British Columbia Sablefish (Anoplopoma fimbria) Management Procedure for the 2025-26 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/018. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41293903.pdf)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_018-fra.pdf)] 
-
-1. Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2023 data update. Can. Tech. Rep. Fish. Aquat. Sci. In press: viii + 263 p.
+1. DFO. 2025. Application of the British Columbia Sablefish (*Anoplopoma fimbria*) Management Procedure for the 2025-26 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/018. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41293903.pdf)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_018-fra.pdf)] 
 
 1. Anderson, S.C., Huynh, Q.C., Davidson, L.N.K., King, J.R. 2025. Pacific Spiny Dogfish (*Squalus suckleyi*) Population Modelling for Outside Waters of British Columbia in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + 184. In press.
 
@@ -28,7 +26,11 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. Regular, P.M. 2025. Extending the Northern Cod (*Gadus morhua*) Assessment Model - Part III: Revisiting the Limit Reference Point. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/019. iv + 5 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294270.pdf)][[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294294.pdf)]
 
-1. Johnson, S.D.N., Cox, S.P., Holt, K.R., Lacko, L.C., Kronlund, A.R. and Rooper, C.N. 2025. Stock Status and Management Procedure Performance for the BC Sablefish (Anoplopoma fimbria) Fishery for 2022/23. DFO Can. Sci. Advis. Sec. Res. Doc. 2024/072. iv + 132 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41279281.pdf)][[French](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-5/Fs70-5-2024-072-fra.pdf)]
+1. Johnson, S.D.N., Cox, S.P., Holt, K.R., Lacko, L.C., Kronlund, A.R. and Rooper, C.N. 2025. Stock Status and Management Procedure Performance for the BC Sablefish (*Anoplopoma fimbria*) Fishery for 2022/23. DFO Can. Sci. Advis. Sec. Res. Doc. 2024/072. iv + 132 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41279281.pdf)][[French](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-5/Fs70-5-2024-072-fra.pdf)]
+
+1. Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2023 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3641: viii + 262 p. [[English](https://doi.org/10.60825/aevx-nb49)]
+
+1. DFO. 2024. Status Update of Pacific Cod (*Gadus macrocephalus*) off the West Coast of Vancouver Island in 2023. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/003. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-fra.html), [Github](https://github.com/pbs-assess/pacific-cod-2023)]
 
 1. DFO. 2024. NAFO Divisions 2J3KL Northern Cod (*Gadus morhua*) Stock Assessment to 2024. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. 2024/049. [[English](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-eng.pdf)][[French](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-fra.pdf)]
 
@@ -56,9 +58,9 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 
 1. Darcy, A., Nozères, C., Ricard, D., Roberston, K., and Sylvain, F.-É. 2024. Identification guide for commonly encountered prey items found in stomach contents of Northwest Atlantic marine fishes. Technical Report 3591: vii + 172 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41227165.pdf)]
 
-1. Hardy, S.M., Lacko, L.C. and Holt, K.R. 2024. Summary of the 2022 British Columbia Sablefish (Anoplopoma fimbria) trap survey, October 3–November 19, 2022. Can. Tech. Rep. Fish. Aquat. Sci. 3625: vii + 55 p. [[English](https://publications.gc.ca/collections/collection_2024/mpo-dfo/Fs97-6-3625-eng.pdf)]
+1. Hardy, S.M., Lacko, L.C. and Holt, K.R. 2024. Summary of the 2022 British Columbia Sablefish (*Anoplopoma fimbria*) trap survey, October 3–November 19, 2022. Can. Tech. Rep. Fish. Aquat. Sci. 3625: vii + 55 p. [[English](https://publications.gc.ca/collections/collection_2024/mpo-dfo/Fs97-6-3625-eng.pdf)]
 
-1. DFO. 2024. Application of the British Columbia Sablefish (Anoplopoma fimbria) Management Procedure for the 2024-25 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/013. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41244072.pdf)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_013-fra.pdf)]
+1. DFO. 2024. Application of the British Columbia Sablefish (*Anoplopoma fimbria*) Management Procedure for the 2024-25 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/013. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41244072.pdf)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_013-fra.pdf)]
 
 1. Holt, C.A., Holt, K., Warkentin, L., Wor, C., Connors, B., Grant, S., Huang, A.-M., and Marentette, J. 2023. Guidelines for Defining Limit Reference Points for Pacific Salmon Stock Management Units. DFO Can. Sci. Advis. Sec. Res. Doc. 2023/009. iv + 66 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41195218.pdf)]
@@ -81,11 +83,11 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 1. Ricard, D., Fishman, D., Rolland, N., Sylvain, F.-É., Turcotte, F. and Vergara, P. 2023. Validation of the paired sets from the comparative fishing experiments conducted between *CCGS Teleost* and *CCGS Capt. Jacques Cartier* in the southern Gulf of St. Lawrence, September 2021 and 2022. Can. Tech. Rep. Fish. Aquat. Sci. 3547: v + 274 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41115478.pdf)]
 
-1. DFO. 2023. Application of the British Columbia Sablefish (Anoplopoma fimbria) Management Procedure for the 2023-24 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/009. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41203938.pdf)] [[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41201024.pdf)]
+1. DFO. 2023. Application of the British Columbia Sablefish (*Anoplopoma fimbria*) Management Procedure for the 2023-24 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/009. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41203938.pdf)] [[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41201024.pdf)]
 
-1. Lacko, L.C., Acheson, S.M. and Holt, K.R. 2023. Summary of the annual 2021 Sablefish (Anoplopoma fimbria) trap survey, October 6 - November 21, 2021. Can. Tech. Rep. Fish. Aquat. Sci. 3530: vii + 48 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-6-3530-eng.pdf)]
+1. Lacko, L.C., Acheson, S.M. and Holt, K.R. 2023. Summary of the annual 2021 Sablefish (*Anoplopoma fimbria*) trap survey, October 6 - November 21, 2021. Can. Tech. Rep. Fish. Aquat. Sci. 3530: vii + 48 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-6-3530-eng.pdf)]
 
-1. Lacko, L.C., Temple, K.L., Holt, K.R., Supernault, J.K., Kronlund, A.R., Wyeth, M.R., and Connors, B.M. 2023. Development of methods in support of a head-only sampling program for Sablefish (Anoplopoma fimbria) in British Columbia. Can. Tech. Rep. Fish. Aquat. Sci. 3580:
+1. Lacko, L.C., Temple, K.L., Holt, K.R., Supernault, J.K., Kronlund, A.R., Wyeth, M.R., and Connors, B.M. 2023. Development of methods in support of a head-only sampling program for Sablefish (*Anoplopoma fimbria*) in British Columbia. Can. Tech. Rep. Fish. Aquat. Sci. 3580:
 vi + 19 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-6-3580-eng.pdf)]
 
 1. Ricard, D., Gomez, C., Emberley, J., Regnier-McKellar, C. and Martin, R. 2022. Marine fish and invertebrate atlas: geographic distribution, population indices and environmental associations of marine species in the Scotian Shelf and Bay of Fundy derived from the annual Maritimes summer survey (1970-2020). Can. Tech. Rep. Fish. Aquat. Sci. 3498: viii + 192 p.
@@ -116,7 +118,7 @@ vi + 19 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2022/2022_041-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2022/2022_041-fra.html)]
 
-1. Lacko, L.C., Acheson, S.M. and Connors, B.M. 2021. Summary of the annual 2020 sablefish (Anoplopoma fimbria) trap survey, October 7 - November 21, 2020. Can. Tech. Rep. Fish. Aquat. Sci. 3431: vi + 50 p. [[English](https://publications.gc.ca/collections/collection_2021/mpo-dfo/Fs97-6-3431-eng.pdf)]
+1. Lacko, L.C., Acheson, S.M. and Connors, B.M. 2021. Summary of the annual 2020 sablefish (*Anoplopoma fimbria*) trap survey, October 7 - November 21, 2020. Can. Tech. Rep. Fish. Aquat. Sci. 3431: vi + 50 p. [[English](https://publications.gc.ca/collections/collection_2021/mpo-dfo/Fs97-6-3431-eng.pdf)]
 
 1. DFO. 2021. Population status update for the northern resident killer whale (*Orcinus orca*) in 2020. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/030. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-fra.html)]
 
@@ -133,7 +135,7 @@ DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/011.
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_011-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_011-fra.html)]
 
-1. DFO. 2021. Status Update of Pacifc Cod (*Gadus macrocephalus*) for West Coast Vancouver Island (Area 3CD), and Hecate Strait and Queen Charlotte Sound (Area 5ABCD) in 2020. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/002.
+1. DFO. 2021. Status Update of Pacific Cod (*Gadus macrocephalus*) for West Coast Vancouver Island (Area 3CD), and Hecate Strait and Queen Charlotte Sound (Area 5ABCD) in 2020. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/002.
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_002-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_002-fra.html)]
 [[GitHub repository](https://github.com/pbs-assess/pacific-cod-2020)]
@@ -191,8 +193,7 @@ DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/011.
 [[French](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2020/2020_004-fra.html)]
 [[GitHub repository](https://github.com/pbs-assess/herringsr)]
 
-1. Forrest, R.E., Anderson, S.C., Grandin, C.J., and Paul J. Starr. In press. Assessment of Pacific Cod (*Gadus macrocephalus*) for Hecate Strait and Queen Charlotte Sound (Area 5ABCD), and
-West Coast Vancouver Island (Area 3CD) in 2018. DFO Can. Sci. Advis. Sec. Res. Doc.
+1. Forrest, R.E., Anderson, S.C., Grandin, C.J., and Paul J. Starr. 2020. Assessment of Pacific Cod (*Gadus macrocephalus*) for Hecate Strait and Queen Charlotte Sound (Area 5ABCD), and West Coast Vancouver Island (Area 3CD) in 2018. DFO Can. Sci. Advis. Sec. Res. Doc.
 2020/070 iv + 204 p.
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2020/2020_070-eng.html)],
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2020/2020_070-fra.html)].
