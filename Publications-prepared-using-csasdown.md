@@ -10,7 +10,7 @@
 
 1. Pestal, G.P. and Carr-Harris, C. 2025. Biological Benchmarks and Building Blocks for Aggregatelevel Management Targets for Skeena and Nass Sockeye Salmon (*Oncorhynchus nerka*). DFO Can. Sci. Advis. Sec. Res. Doc. 2024/056. v + 300 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_056-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_056-fra.html)]
 
-1. Glaser, D.M., Connors, B.M., Dionne, K., and Huang, A.M. 2025. Estimating Precautionary Approach Reference Points and Assessing Consequences of Harvest Control Rules for Fraser River Pink Salmon (*Oncorhynchus gorbuscha*). DFO Can. Sci. Advis. Sec. Res. Doc. 2024/063. iv + 31 p. [[English](https://publications.gc.ca/site/eng/9.946519/publication.html)] [[French](https://publications.gc.ca/site/fra/9.946519/publication.html)] [[GitHub](https://github.com/Pacific-salmon-assess/FR-PK-ResDoc)]
+1. Glaser, D.M., Connors, B.M., Dionne, K., and Huang, A.M. 2025. Estimating Precautionary Approach Reference Points and Assessing Consequences of Harvest Control Rules for Fraser River Pink Salmon (*Oncorhynchus gorbuscha*). DFO Can. Sci. Advis. Sec. Res. Doc. 2024/063. iv + 31 p. [[English](https://publications.gc.ca/site/eng/9.946519/publication.html)] [[French](https://publications.gc.ca/site/fra/9.946519/publication.html)] [[GitHub repository](https://github.com/Pacific-salmon-assess/FR-PK-ResDoc)]
 
 1. Ricard, D., Rolland, N., Surette, T., and Vergara, P. 2025. The *gulf* R package: quality assurance and quality control of presence, abundance and biomass indices derived from the annual September ecosystem survey of the southern Gulf of St. Lawrence (1971-2021). Can. Tech. Rep. Fish. Aquat. Sci. 3682: vi + 137 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41281524.pdf)]
@@ -37,7 +37,7 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2023 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3641: viii + 262 p. [[English](https://doi.org/10.60825/aevx-nb49)]
 
-1. DFO. 2024. Status Update of Pacific Cod (*Gadus macrocephalus*) off the West Coast of Vancouver Island in 2023. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/003. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-fra.html), [Github](https://github.com/pbs-assess/pacific-cod-2023)]
+1. DFO. 2024. Status Update of Pacific Cod (*Gadus macrocephalus*) off the West Coast of Vancouver Island in 2023. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/003. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-fra.html), [Github repository](https://github.com/pbs-assess/pacific-cod-2023)]
 
 1. DFO. 2024. NAFO Divisions 2J3KL Northern Cod (*Gadus morhua*) Stock Assessment to 2024. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. 2024/049. [[English](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-eng.pdf)][[French](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-fra.pdf)]
 
@@ -78,7 +78,7 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 [[French](https://publications.gc.ca/collections/collection_2023/mpo-dfo/fs70-5/Fs70-5-2023-010-fra.pdf)]
 [[GitHub repository](https://github.com/Pacific-salmon-assess/SalmonLRP_csasdown)]
 
-1. DFO. 2023. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in 2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/031. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-fra.html)]
+1. DFO. 2023. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in 2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/031. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-eng.html)] [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_031-fra.html)]
 
 1. Neves, B.M., Auger, V., Edinger, E., Lockhart, P., and Morrissey, C. 2023. Preparing for remotely operated vehicle (ROV) seafloor surveys: a descriptive checklist for ocean scientists and managers. Can. Tech. Rep. Fish. Aquat. Sci. 3578: ix + 37 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41212459.pdf)]
 
