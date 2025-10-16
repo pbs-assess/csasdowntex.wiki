@@ -1,3 +1,9 @@
+1. Pestal, G.P., Carr-Harris, C., Cox-Rogers, S., English, K., Alexander, R., and the Skeena Nass Sockeye Technical Working Group. 2025. Sockeye Salmon (*Oncorhynchus nerka*) from the Skeena and Nass Basins, British Columbia: Population Structure and Spawner-Recruit Data. Can. Tech. Rep. Fish. Aquat. Sci. 3661: x + 182 p. [[English](https://doi.org/10.60825/zye0-7q50)]
+
+1. Pestal, G.P. and Carr-Harris, C. 2025. Biological Benchmarks and Building Blocks for Aggregatelevel Management Targets for Skeena and Nass Sockeye Salmon (*Oncorhynchus nerka*). DFO Can. Sci. Advis. Sec. Res. Doc. 2024/056. v + 300 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_056-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_056-fra.html)]
+
+1. Glaser, D.M., Connors, B.M., Dionne, K., and Huang, A.M. 2025. Estimating Precautionary Approach Reference Points and Assessing Consequences of Harvest Control Rules for Fraser River Pink Salmon (*Oncorhynchus gorbuscha*). DFO Can. Sci. Advis. Sec. Res. Doc. 2024/063. iv + 31 p. [[English](https://publications.gc.ca/site/eng/9.946519/publication.html)] [[French](https://publications.gc.ca/site/fra/9.946519/publication.html)] [[GitHub](https://github.com/Pacific-salmon-assess/FR-PK-ResDoc)]
+
 1. DFO. 2025. An Investigation of Ageing Requirements to Support the British Columbia Sablefish (*Anoplopoma fimbria*) Operating Model. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/013. In press.
 
 1. Ricard, D., Rolland, N., Surette, T., and Vergara, P. 2025. The *gulf* R package: quality assurance and quality control of presence, abundance and biomass indices derived from the annual September ecosystem survey of the southern Gulf of St. Lawrence (1971-2021). Can. Tech. Rep. Fish. Aquat. Sci. 3682: vi + 137 p.
@@ -89,6 +95,8 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 
 1. Lacko, L.C., Temple, K.L., Holt, K.R., Supernault, J.K., Kronlund, A.R., Wyeth, M.R., and Connors, B.M. 2023. Development of methods in support of a head-only sampling program for Sablefish (*Anoplopoma fimbria*) in British Columbia. Can. Tech. Rep. Fish. Aquat. Sci. 3580:
 vi + 19 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-6-3580-eng.pdf)]
+
+1. Pestal G., V. Mather, F. West, Z. Liller, and S. Smith. 2022. Review of available abundance, age, and stock composition data useful for reconstructing historical stock specific runs, harvest, and escapement of Yukon River Chinook salmon (*Oncorhynchus tshawytscha*), 1981-2019. Pacific Salmon Comm. Tech. Rep. No. 48: 347 p. [[PDF](https://www.psc.org/wp-admin/admin-ajax.php?juwpfisadmin=false&action=wpfd&task=file.download&wpfd_category_id=33&wpfd_file_id=14359&token=&preview=1)] [[Report series](https://www.psc.org/publications/technical-reports/technical-report-series/)]
 
 1. Ricard, D., Gomez, C., Emberley, J., Regnier-McKellar, C. and Martin, R. 2022. Marine fish and invertebrate atlas: geographic distribution, population indices and environmental associations of marine species in the Scotian Shelf and Bay of Fundy derived from the annual Maritimes summer survey (1970-2020). Can. Tech. Rep. Fish. Aquat. Sci. 3498: viii + 192 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41066005.pdf)]
