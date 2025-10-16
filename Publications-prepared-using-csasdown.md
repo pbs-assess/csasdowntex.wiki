@@ -4,7 +4,7 @@
 
 1. Regular, P.M., Skanes, K., Kumar, R., Rideout, R.M., Novaczek, E., Hatefi, F., Gregory, R.S., Koen-Alonso, M., and Dwyer, K.S. Assessment of the Northern Cod (*Gadus morhua*) stock in NAFO Divisions 2J3KL in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + xx p. In press.
 
-1. Anderson, S.C., Huynh, Q.C., Davidson, L.N.K., King, J.R. 2025. Pacific Spiny Dogfish (*Squalus suckleyi*) Population Modelling for Outside Waters of British Columbia in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + 184. In press.
+1. Anderson, S.C., Huynh, Q.C., Davidson, L.N.K., King, J.R. 2025. Pacific Spiny Dogfish (*Squalus suckleyi*) Population Modelling for Outside Waters of British Columbia in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + 184. In press. [[GitHub repository](https://github.com/pbs-assess/dogfish-assess)]
 
 1. Pestal, G.P., Carr-Harris, C., Cox-Rogers, S., English, K., Alexander, R., and the Skeena Nass Sockeye Technical Working Group. 2025. Sockeye Salmon (*Oncorhynchus nerka*) from the Skeena and Nass Basins, British Columbia: Population Structure and Spawner-Recruit Data. Can. Tech. Rep. Fish. Aquat. Sci. 3661: x + 182 p. [[English](https://doi.org/10.60825/zye0-7q50)]
 
@@ -37,7 +37,7 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2023 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3641: viii + 262 p. [[English](https://doi.org/10.60825/aevx-nb49)]
 
-1. DFO. 2024. Status Update of Pacific Cod (*Gadus macrocephalus*) off the West Coast of Vancouver Island in 2023. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/003. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-fra.html), [Github repository](https://github.com/pbs-assess/pacific-cod-2023)]
+1. DFO. 2024. Status Update of Pacific Cod (*Gadus macrocephalus*) off the West Coast of Vancouver Island in 2023. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/003. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-fra.html), [GitHub repository](https://github.com/pbs-assess/pacific-cod-2023)]
 
 1. DFO. 2024. NAFO Divisions 2J3KL Northern Cod (*Gadus morhua*) Stock Assessment to 2024. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. 2024/049. [[English](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-eng.pdf)][[French](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-fra.pdf)]
 
