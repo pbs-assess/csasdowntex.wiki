@@ -161,12 +161,21 @@ DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/011.
 1. Anderson, E.D., King, J.R. and Zubkowski, T.B. 2021. Ecosystem-Based Juvenile Pacific Salmon (*Oncorhynchus* spp.) Survey on the North Coast of British Columbia, October 6-16, 2020. Can. Data Rep. Fish. Aquat. Sci. 1331: vi + 36 p.
 [[English](http://publications.gc.ca/site/eng/9.894954/publication.html)]
 
-1. Nephin, J., Jeffery, S., Thiess, M., Archer, S., Murdock, I., Boschen-Rose, J., and Dudas, S. 2020. Methods and results from remotely operated vehicle (ROV) survey PAC2017-030: Exploring high and low current areas in the Salish Sea. Can. Tech. Rep. Fish. Aquat. Sci. 3405: vi + 39 p. [[English](http://www.publications.gc.ca/site/eng/9.891774/publication.html)]
-
 1. Jackson, J.W., Head, E.J.H., Beazley, L.I. and Cogswell, A.T. 2021. Oceanographic monitoring of the Gully MPA – A synopsis of data collected by the Atlantic Zone Monitoring Program. Can. Tech. Rep. Hydrogr. Ocean Sci. 337: xiv + 87 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/41014984.pdf)]
 [[GitHub Repository](https://github.com/AtlanticR/reproducible-gully-report)]
 
 1. Obradovich, S.G., Hansen, S.C., Zhang, Z., MacNeill, S., Nichol, L.M., Rooper, C.N., St. Germain, C., Curtis, D.L., Waddell, B.J., and Barton, L.L. 2021. Pre-COSEWIC review of DFO information on Northern Abalone (*Haliotis kamtschatkana*) along the Pacific Coast of Canada. DFO Can. Sci. Advis. Sec. Res. Doc. 2021/001. v + 70 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_001-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_001-fra.html)]
+
+1. Haggarty, D.R., Huynh, Q.C., Forrest, R.E., Anderson, S.C., Bresch, M.J., Keppel, E.A. 2022.
+Evaluation of potential rebuilding strategies for Inside Yelloweye Rockfish (*Sebastes ruberrimus*) in British Columbia. DFO Can. Sci. Advis. Sec. Res. Doc. 2021/008. vi + 139 p.
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_008-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_008-fra.html)] [[GitHub repository](https://github.com/pbs-assess/yelloweye-inside)]
+
+1. Anderson, S.C., Forrest, R.E., Huynh, Q.C., Keppel, E.A. 2021. A management procedure framework for groundﬁsh in British Columbia. DFO Can. Sci. Advis. Sec. Res. Doc. 2021/007.
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_007-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_007-fra.html)]
+[[GitHub repository](https://github.com/pbs-assess/gfmp)]
+
+1. Nephin, J., Jeffery, S., Thiess, M., Archer, S., Murdock, I., Boschen-Rose, J., and Dudas, S. 2020. Methods and results from remotely operated vehicle (ROV) survey PAC2017-030: Exploring high and low current areas in the Salish Sea. Can. Tech. Rep. Fish. Aquat. Sci. 3405: vi + 39 p. [[English](http://www.publications.gc.ca/site/eng/9.891774/publication.html)]
 
 1. Ouellette-Plante, J., Chabot, D., Nozères, C. et Bourdages, H. 2020. Régimes alimentaires de poissons démersaux provenant des relevés écosystémiques du NGCC Teleost dans l’estuaire et le nord du golfe du Saint-Laurent, août 2015-2017. Rapp. tech. can. sci. halieut. aquat. 3383: v + 124 p. [[French](https://waves-vagues.dfo-mpo.gc.ca/Library/40889191.pdf)] [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/40889178.pdf)]
 
@@ -186,15 +195,6 @@ DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/011.
 
 1. DFO. 2020. Evaluating the robustness of candidate management procedures in the BC Sablefish (*Anoplopoma fibria*) fishery for 2019-2020. DFO Can. Sci. Advis. Sec. Sci. Resp. 2020/025.
 [[GitHub Repository](https://github.com/samueldnj/SablefishSR2019)]
-
-1. Haggarty, D.R., Huynh, Q.C., Forrest, R.E., Anderson, S.C., Bresch, M.J., Keppel, E.A. 2022.
-Evaluation of potential rebuilding strategies for Inside Yelloweye Rockfish (*Sebastes ruberrimus*) in British Columbia. DFO Can. Sci. Advis. Sec. Res. Doc. 2021/008. vi + 139 p.
-[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_008-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_008-fra.html)] [[GitHub repository](https://github.com/pbs-assess/yelloweye-inside)]
-
-1. Anderson, S.C., Forrest, R.E., Huynh, Q.C., Keppel, E.A. 2021. A management procedure framework for groundﬁsh in British Columbia. DFO Can. Sci. Advis. Sec. Res. Doc. 2021/007.
-[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_007-eng.html)]
-[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_007-fra.html)]
-[[GitHub repository](https://github.com/pbs-assess/gfmp)]
 
 1. DFO. 2020. Updated indices of abundance to 2019 for Winter Flounder from NAFO Div. 4T, Witch Flounder from NAFO Divs. 4RST and White Hake from NAFO Div. 4T. DFO Can. Sci. Advis. Sec. Sci. Resp. 2020/008. 
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2020/2020_008-eng.html)]
