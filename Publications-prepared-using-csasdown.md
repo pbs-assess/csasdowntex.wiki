@@ -1,10 +1,16 @@
+1. DFO. 2025. An Investigation of Ageing Requirements to Support the British Columbia Sablefish (*Anoplopoma fimbria*) Operating Model. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/013. In press.
+
+1. DFO. NAFO Divisions 2J3KL Northern Cod (*Gadus morhua*) Stock Assessment to 2025. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. In press.
+
+1. Regular, P.M., Skanes, K., Kumar, R., Rideout, R.M., Novaczek, E., Hatefi, F., Gregory, R.S., Koen-Alonso, M., and Dwyer, K.S. Assessment of the Northern Cod (*Gadus morhua*) stock in NAFO Divisions 2J3KL in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + xx p. In press.
+
+1. Anderson, S.C., Huynh, Q.C., Davidson, L.N.K., King, J.R. 2025. Pacific Spiny Dogfish (*Squalus suckleyi*) Population Modelling for Outside Waters of British Columbia in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + 184. In press.
+
 1. Pestal, G.P., Carr-Harris, C., Cox-Rogers, S., English, K., Alexander, R., and the Skeena Nass Sockeye Technical Working Group. 2025. Sockeye Salmon (*Oncorhynchus nerka*) from the Skeena and Nass Basins, British Columbia: Population Structure and Spawner-Recruit Data. Can. Tech. Rep. Fish. Aquat. Sci. 3661: x + 182 p. [[English](https://doi.org/10.60825/zye0-7q50)]
 
 1. Pestal, G.P. and Carr-Harris, C. 2025. Biological Benchmarks and Building Blocks for Aggregatelevel Management Targets for Skeena and Nass Sockeye Salmon (*Oncorhynchus nerka*). DFO Can. Sci. Advis. Sec. Res. Doc. 2024/056. v + 300 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_056-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_056-fra.html)]
 
 1. Glaser, D.M., Connors, B.M., Dionne, K., and Huang, A.M. 2025. Estimating Precautionary Approach Reference Points and Assessing Consequences of Harvest Control Rules for Fraser River Pink Salmon (*Oncorhynchus gorbuscha*). DFO Can. Sci. Advis. Sec. Res. Doc. 2024/063. iv + 31 p. [[English](https://publications.gc.ca/site/eng/9.946519/publication.html)] [[French](https://publications.gc.ca/site/fra/9.946519/publication.html)] [[GitHub](https://github.com/Pacific-salmon-assess/FR-PK-ResDoc)]
-
-1. DFO. 2025. An Investigation of Ageing Requirements to Support the British Columbia Sablefish (*Anoplopoma fimbria*) Operating Model. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/013. In press.
 
 1. Ricard, D., Rolland, N., Surette, T., and Vergara, P. 2025. The *gulf* R package: quality assurance and quality control of presence, abundance and biomass indices derived from the annual September ecosystem survey of the southern Gulf of St. Lawrence (1971-2021). Can. Tech. Rep. Fish. Aquat. Sci. 3682: vi + 137 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41281524.pdf)]
@@ -14,13 +20,8 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_010-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_010-fra.html)]
 
-1. DFO. NAFO Divisions 2J3KL Northern Cod (*Gadus morhua*) Stock Assessment to 2025. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. In press.
-
-1. Regular, P.M., Skanes, K., Kumar, R., Rideout, R.M., Novaczek, E., Hatefi, F., Gregory, R.S., Koen-Alonso, M., and Dwyer, K.S. Assessment of the Northern Cod (*Gadus morhua*) stock in NAFO Divisions 2J3KL in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + xx p. In press.
-
 1. DFO. 2025. Application of the British Columbia Sablefish (*Anoplopoma fimbria*) Management Procedure for the 2025-26 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/018. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41293903.pdf)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_018-fra.pdf)] 
 
-1. Anderson, S.C., Huynh, Q.C., Davidson, L.N.K., King, J.R. 2025. Pacific Spiny Dogfish (*Squalus suckleyi*) Population Modelling for Outside Waters of British Columbia in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + 184. In press.
 
 1. Dunic, J.C. and Anderson, S.C. 2025. Assessing the quality of groundfish population indices derived from the small-mesh multi-species bottom trawl survey. Can. Tech. Rep. Fish. Aquat. Sci. 3667: v + 40 p. [[English](https://doi.org/10.60825/rjyz-8w29)]
 
