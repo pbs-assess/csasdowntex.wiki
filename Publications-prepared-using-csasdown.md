@@ -22,7 +22,6 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. DFO. 2025. Application of the British Columbia Sablefish (*Anoplopoma fimbria*) Management Procedure for the 2025-26 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/018. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41293903.pdf)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_018-fra.pdf)] 
 
-
 1. Dunic, J.C. and Anderson, S.C. 2025. Assessing the quality of groundfish population indices derived from the small-mesh multi-species bottom trawl survey. Can. Tech. Rep. Fish. Aquat. Sci. 3667: v + 40 p. [[English](https://doi.org/10.60825/rjyz-8w29)]
 
 1. Huynh, Q.C., Siegle, M.R., and Haggarty, D.R. 2025. Application of the Management Procedure Framework for Outside Quillback Rockfish (*Sebastes maliger*) in British Columbia in 2021. DFO Can. Sci. Advis. Sec. Res. Doc. 2024/028. iv + 201 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_028-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_028-fra.html)] 
