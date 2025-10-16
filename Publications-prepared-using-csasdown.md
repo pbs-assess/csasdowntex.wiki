@@ -37,7 +37,7 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2023 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3641: viii + 262 p. [[English](https://doi.org/10.60825/aevx-nb49)]
 
-1. DFO. 2024. Status Update of Pacific Cod (*Gadus macrocephalus*) off the West Coast of Vancouver Island in 2023. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/003. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-fra.html), [GitHub repository](https://github.com/pbs-assess/pacific-cod-2023)]
+1. DFO. 2024. Status Update of Pacific Cod (*Gadus macrocephalus*) off the West Coast of Vancouver Island in 2023. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/003. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_003-fra.html)] [[GitHub repository](https://github.com/pbs-assess/pacific-cod-2023)]
 
 1. DFO. 2024. NAFO Divisions 2J3KL Northern Cod (*Gadus morhua*) Stock Assessment to 2024. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. 2024/049. [[English](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-eng.pdf)][[French](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-6/Fs70-6-2024-049-fra.pdf)]
 
@@ -52,11 +52,11 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. Grandin, C.J., Anderson, S.C. and English, P.A. 2024. Arrowtooth Flounder (*Atheresthes stomias*)
 Stock Assessment for the West Coast of British Columbia in 2021. DFO Can. Sci. Advis. Sec.
-Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/SAR-AS/2023/2023_042-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/SAR-AS/2023/2023_042-fra.html)]
+Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/SAR-AS/2023/2023_042-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/SAR-AS/2023/2023_042-fra.html)]
 
 1. Hebert, D., Layton, C., Brickman, D., and Galbraith, P.S. 2024. Physical Oceanographic Conditions on the Scotian Shelf and in the Gulf of Maine during 2023. Can. Tech. Rep. Hydrogr. Ocean Sci. 380: vi + 71 p. [[English](https://publications.gc.ca/collections/collection_2024/mpo-dfo/Fs97-18-380-eng.pdf)]
 
-1. Huynh, Q.C., Siegle, M.R., and Haggarty, D.R. 2024. Application of the Management Procedure Framework for Inside Quillback Rockfish (*Sebastes maliger*) in British Columbia in 2021. DFO Can. Sci. Advis. Sec. Res. Doc. 2024/017. iv + 157 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_017-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_017-fra.html)]
+1. Huynh, Q.C., Siegle, M.R., and Haggarty, D.R. 2024. Application of the Management Procedure Framework for Inside Quillback Rockfish (*Sebastes maliger*) in British Columbia in 2021. DFO Can. Sci. Advis. Sec. Res. Doc. 2024/017. iv + 157 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_017-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_017-fra.html)]
 
 1. Command, R.J., Neves, B.M., Nozères, C., Hayes, V., Dinn, C., de Mendonça, S.N., Boulard, M., Lawton, P., Rodriguez, E., and Janes, J. 2024. In situ Image Guide to the Fauna of the Laurentian Channel Marine Protected Area. Can. Tech. Rep. Fish. Aquat. Sci. 3635: v + 178 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/4125711x.pdf)]
 
@@ -114,7 +114,7 @@ vi + 19 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_020-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_020-fra.html)]
 
-1. DFO. 2022. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in 2021. DFO Can. Sci. Advis. Sec. Sci. Resp. 2022/027. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_027-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_027-fra.html)]
+1. DFO. 2022. Population status update for the Northern Resident Killer Whale (*Orcinus orca*) in 2021. DFO Can. Sci. Advis. Sec. Sci. Resp. 2022/027. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_027-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_027-fra.html)]
 
 1. McMillan, C.J., Keppel, E.A., Spaven, L.D. and Doniol-Valcroze, T. 2022. Preliminary report on the seasonal abundance and distribution of cetaceans in the southern Salish Sea in response to TMX Recommendations 5 and 6 (Year 1). Can. Tech. Rep. Fish. Aquat. Sci. 3474: vi + 33 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/Library/4105149x.pdf)]
@@ -129,7 +129,7 @@ vi + 19 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo
 
 1. Lacko, L.C., Acheson, S.M. and Connors, B.M. 2021. Summary of the annual 2020 sablefish (*Anoplopoma fimbria*) trap survey, October 7 - November 21, 2020. Can. Tech. Rep. Fish. Aquat. Sci. 3431: vi + 50 p. [[English](https://publications.gc.ca/collections/collection_2021/mpo-dfo/Fs97-6-3431-eng.pdf)]
 
-1. DFO. 2021. Population status update for the northern resident killer whale (*Orcinus orca*) in 2020. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/030. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-eng.html), [French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-fra.html)]
+1. DFO. 2021. Population status update for the northern resident killer whale (*Orcinus orca*) in 2020. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/030. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_030-fra.html)]
 
 1. DFO. 2021. Stock status update with application of management procedures for Pacific Herring (*Clupea pallasii*) in British Columbia: Status in 2021 and forecast for 2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/039.
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_039-eng.html)]
