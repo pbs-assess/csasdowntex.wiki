@@ -26,6 +26,10 @@ Can. Sci. Advis. Sec. Sci. Resp. 2025/010.
 
 1. Huynh, Q.C., Siegle, M.R., and Haggarty, D.R. 2025. Application of the Management Procedure Framework for Outside Quillback Rockfish (*Sebastes maliger*) in British Columbia in 2021. DFO Can. Sci. Advis. Sec. Res. Doc. 2024/028. iv + 201 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_028-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_028-fra.html)] 
 
+1. King, J.R., Jung, Y., Flynn, K.L., Dennis-Bohm, H., Tabata, A.M., and Boldt, J.L. 2025. Integrated
+Pelagic Ecosystem Survey on the Vancouver Island Continental Shelf, June 24 - July 23, 2024.
+Can. Tech. Rep. Fish. Aquat. Sci. 3698: vii + 114 p. [[English](https://doi.org/10.60825/7tm8-dz55)]
+
 1. Regular, P.M., Robertson, G.J., Kumar, R., Varkey, D.A., Gregory, R.S., Lewis, R.S., Skanes, K., Gullage, N., Koen-Alonso, M., and Dwyer, K.S. 2025. Extending the Northern Cod (*Gadus morhua*) Assessment Model - Part I: Bridging Gaps with Additional Data and Model Variations. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/034. iv + 79 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294166.pdf)] [[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/4129418x.pdf)]
 
 1. Regular, P.M., Kumar, R., Varkey, D.A., Koen-Alonso, M., and Stenson, G.B. 2025. Extending the Northern Cod (*Gadus morhua*) Assessment Model - Part II: Quantifying the Impact of Capelin and Seals. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/035. iv + 36 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294191.pdf)] [[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294208.pdf)]
@@ -66,6 +70,10 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 
 1. Darcy, A., Nozères, C., Ricard, D., Roberston, K., and Sylvain, F.-É. 2024. Identification guide for commonly encountered prey items found in stomach contents of Northwest Atlantic marine fishes. Technical Report 3591: vii + 172 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41227165.pdf)]
 
+1. Boldt, J.L., Tabata, A.M., Dennis-Bohm, H., Zubkowski, T.B., Flynn, K.L., and King, J.R. 2024.
+Integrated Pelagic Ecosystem Survey on the Vancouver Island Continental Shelf, July 4 -
+August 2, 2023. Can. Tech. Rep. Fish. Aquat. Sci. 3575: vii + 111 p. [[English](https://science-catalogue.canada.ca/record=4122686~S6)]
+
 1. Hardy, S.M., Lacko, L.C. and Holt, K.R. 2024. Summary of the 2022 British Columbia Sablefish (*Anoplopoma fimbria*) trap survey, October 3–November 19, 2022. Can. Tech. Rep. Fish. Aquat. Sci. 3625: vii + 55 p. [[English](https://publications.gc.ca/collections/collection_2024/mpo-dfo/Fs97-6-3625-eng.pdf)]
 
 1. DFO. 2024. Application of the British Columbia Sablefish (*Anoplopoma fimbria*) Management Procedure for the 2024-25 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/013. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41244072.pdf)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_013-fra.pdf)]
@@ -92,6 +100,10 @@ Res. Doc. 2024/071. v + 145 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Pu
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41115478.pdf)]
 
 1. DFO. 2023. Application of the British Columbia Sablefish (*Anoplopoma fimbria*) Management Procedure for the 2023-24 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/009. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41203938.pdf)] [[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41201024.pdf)]
+
+1. King, J.R., Tabata, A.M., Dennis-Bohm, H., Zubkowski, T.B., Flynn, K.L., and Boldt, J.L. 2023.
+Integrated Pelagic Ecosystem Survey on the Vancouver Island Continental Shelf, July 4 -
+August 2, 2022. Can. Tech. Rep. Fish. Aquat. Sci. 3545: vii + 102 p. [[English](https://science-catalogue.canada.ca/record=4112031~S6)]
 
 1. Lacko, L.C., Acheson, S.M. and Holt, K.R. 2023. Summary of the annual 2021 Sablefish (*Anoplopoma fimbria*) trap survey, October 6 - November 21, 2021. Can. Tech. Rep. Fish. Aquat. Sci. 3530: vii + 48 p. [[English](https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-6-3530-eng.pdf)]
 
@@ -209,6 +221,8 @@ Evaluation of potential rebuilding strategies for Inside Yelloweye Rockfish (*Se
 [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2020/2020_070-eng.html)]
 [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2020/2020_070-fra.html)]
 [[GitHub repository](https://github.com/pbs-assess/pacific-cod-2018)]
+
+1. King, J., J.L. Boldt, H. Dennis-Bohm, T. Zubkowski, E. Anderson, L. Flostrand and S. Tucker. 2019. Integrated Pelagic Ecosystem Surveys on the Vancouver Island Continental Shelf, July 7 - August 2, 2017 and July 5 - July 29, 2018. Can. Tech. Rep. Fish. Aquat. Sci. 3318: xi + 115 p. [[English](https://science-catalogue.canada.ca/record=4079077~S6)]
 
 1. Swain, D.P., Ricard, D., Rolland, N., and Aubry, É. 2019. Assessment of the southern Gulf of St. Lawrence Atlantic Cod (*Gadus morhua*) stock of NAFO Div. 4T and 4Vn (November to April), March 2019. DFO Can. Sci. Advis. Sec. Res. Doc. 2019/038. iv + 105 p.
 [[English](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2019/2019_038-eng.html)]
