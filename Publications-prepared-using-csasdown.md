@@ -233,3 +233,43 @@ Res. Doc. 2019/041. vii + 321 p.
 [[English](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2019/2019_041-eng.html)]
 [[French](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2019/2019_041-fra.html)]
 [[GitHub repository](https://github.com/pbs-assess/gfsynopsis)]
+
+1. DFO. 2021. Stock status update with application of management procedures for Pacific Herring (*Clupea pallasii*) in British Columbia: Status in 2020 and forecast for 2021. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/001.
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_001-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_001-fra.html)]
+[[GitHub repository](https://github.com/pbs-assess/herringsr)]
+
+1. DFO. 2021. Updated evaluation of management procedures for Pacific Herring (*Clupea pallasii*) in the Strait of Georgia and the West Coast of Vancouver Island management areas of British Columbia. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/013.
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_013-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_013-fra.html)]
+[[GitHub repository](https://github.com/pbs-assess/herringsr)]
+
+1. DFO. 2021. Stock status update with application of management procedures for Pacific Herring (*Clupea pallasii*) in British Columbia: Status in 2021 and forecast for 2022. DFO Can. Sci. Advis. Sec. Sci. Resp. 2021/039.
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_039-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2021/2021_039-fra.html)]
+[[GitHub repository](https://github.com/pbs-assess/herringsr)]
+
+1. DFO. 2022. Stock status update with application of management procedures for Pacific Herring (*Clupea pallasii*) in British Columbia: Status in 2022 and forecast for 2023. DFO Can. Sci. Advis. Sec. Sci. Resp. 2022/046.
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_046-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2022/2022_046-fra.html)]
+[[GitHub repository](https://github.com/pbs-assess/herringsr)]
+
+1. DFO. 2023. Management strategy evaluation update and evaluation of upper stock reference point options for Pacific Herring (*Clupea pallasii*) in British Columbia, Canada. DFO Can. Sci. Advis. Sec. Sci. Resp. 2023/002.
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_002-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2023/2023_002-fra.html)]
+[[GitHub repository](https://github.com/pbs-assess/herringsr)]
+
+1. DFO. 2024. Stock status update with application of management procedures for Pacific Herring (*Clupea pallasii*) in British Columbia: Status in 2023 and forecast for 2024. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/001.
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_001-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_001-fra.html)]
+[[GitHub repository](https://github.com/pbs-assess/herringsr)]
+
+1. DFO. 2024. Strait of Georgia Pacific Herring (Clupea pallasii) stock update in 2024. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/041.
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_041-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_041-fra.html)]
+[[GitHub repository](https://github.com/pbs-assess/herringsr)]
+
+1. DFO. 2025. Stock status update with application of management procedures for Pacific Herring (*Clupea pallasii*) in British Columbia: Status in 2024 and forecast for 2025. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/005.
+[[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_005-eng.html)]
+[[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2025/2025_005-fra.html)]
+[[GitHub repository](https://github.com/pbs-assess/herringsr)]
