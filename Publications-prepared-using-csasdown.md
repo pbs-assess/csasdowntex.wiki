@@ -1,4 +1,10 @@
+1. Johnson, S.D.N., Cox, S.P., Cleary, J.S., Benson, A.J., Power, S.J.H., Rossi, S.P. 2025. Application of a new modelling framework for the assessment of Pacific Herring
+(*Clupea pallasii*) major stocks and implementation in the management strategy evaluation
+process. DFO Can. Sci. Advis. Sec. Res. Doc. In press.
+
 1. DFO. 2025. An Investigation of Ageing Requirements to Support the British Columbia Sablefish (*Anoplopoma fimbria*) Operating Model. DFO Can. Sci. Advis. Sec. Sci. Resp. 2025/013. In press.
+
+1. Johnson, S.D.N., Cox, S.P., Baker, K.D., Le Corre, N., Coffey, W., Enright, D. 2025. A framework stock assessment for Canada's Northern Shrimp (*Pandalus borealis*) fishery off Newfoundland, Labrador, and Baffin Island. In revision.
 
 1. DFO. NAFO Divisions 2J3KL Northern Cod (*Gadus morhua*) Stock Assessment to 2025. DFO Can. Sci. Advis. Sec. Sci. Advis. Rep. In press.
 
@@ -37,6 +43,8 @@ Can. Tech. Rep. Fish. Aquat. Sci. 3698: vii + 114 p. [[English](https://doi.org/
 1. Regular, P.M. 2025. Extending the Northern Cod (*Gadus morhua*) Assessment Model - Part III: Revisiting the Limit Reference Point. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/019. iv + 5 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294270.pdf)] [[French](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294294.pdf)]
 
 1. Johnson, S.D.N., Cox, S.P., Holt, K.R., Lacko, L.C., Kronlund, A.R. and Rooper, C.N. 2025. Stock Status and Management Procedure Performance for the BC Sablefish (*Anoplopoma fimbria*) Fishery for 2022/23. DFO Can. Sci. Advis. Sec. Res. Doc. 2024/072. iv + 132 p. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41279281.pdf)] [[French](https://publications.gc.ca/collections/collection_2025/mpo-dfo/fs70-5/Fs70-5-2024-072-fra.pdf)]
+
+1. Asselin, N.C., Surette, T., Gagnon, D., Boudreau, S.A. and Chassé, J. 2024. Framework Assessment of the American Lobster (*Homarus americanus*) Stock Status in the Southern Gulf of St. Lawrence (LFAs 23,24, 25, 26A and 26B). DFO Can. Sci. Advis. Sec. Res. Doc. 2024/020. v + 90 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_020-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_020-fra.html)]
 
 1. Anderson, S.C., Dunic, J.C., Keppel, E.A., and Edwards, A.M. 2024. A data synopsis for British Columbia groundfish: 2023 data update. Can. Tech. Rep. Fish. Aquat. Sci. 3641: viii + 262 p. [[English](https://doi.org/10.60825/aevx-nb49)]
 
@@ -77,6 +85,8 @@ August 2, 2023. Can. Tech. Rep. Fish. Aquat. Sci. 3575: vii + 111 p. [[English](
 1. Hardy, S.M., Lacko, L.C. and Holt, K.R. 2024. Summary of the 2022 British Columbia Sablefish (*Anoplopoma fimbria*) trap survey, October 3–November 19, 2022. Can. Tech. Rep. Fish. Aquat. Sci. 3625: vii + 55 p. [[English](https://publications.gc.ca/collections/collection_2024/mpo-dfo/Fs97-6-3625-eng.pdf)]
 
 1. DFO. 2024. Application of the British Columbia Sablefish (*Anoplopoma fimbria*) Management Procedure for the 2024-25 Fishing Year. DFO Can. Sci. Advis. Sec. Sci. Resp. 2024/013. [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41244072.pdf)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ScR-RS/2024/2024_013-fra.pdf)]
+
+1. Asselin, N.C., Surette, T. and Ricard, D. 2023. Analysis of a Comparative Survey Conducted in 2019 and 2020 for Two Different Types of Bottom Trawls Used on Board CCGS M. Perley During the Northumberland Strait Multi-Species Bottom Survey. DFO Can. Sci. Advis. Sec. Res. Doc. 2023/081. iv + 39 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2023/2023_081-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2023/2023_081-fra.html)]
 
 1. Holt, C.A., Holt, K., Warkentin, L., Wor, C., Connors, B., Grant, S., Huang, A.-M., and Marentette, J. 2023. Guidelines for Defining Limit Reference Points for Pacific Salmon Stock Management Units. DFO Can. Sci. Advis. Sec. Res. Doc. 2023/009. iv + 66 p.
 [[English](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41195218.pdf)]
