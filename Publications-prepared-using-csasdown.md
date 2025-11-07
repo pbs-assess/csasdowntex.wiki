@@ -12,6 +12,8 @@ process. DFO Can. Sci. Advis. Sec. Res. Doc. In press.
 
 1. Anderson, S.C., Huynh, Q.C., Davidson, L.N.K., King, J.R. 2025. Pacific Spiny Dogfish (*Squalus suckleyi*) Population Modelling for Outside Waters of British Columbia in 2024. DFO Can. Sci. Advis. Sec. Res. Doc. 2025/nnn. iv + 184. In press. [[GitHub repository](https://github.com/pbs-assess/dogfish-assess)]
 
+1. Ringuette, M., Clay, S., Devred, E., Azetsu-Scott, K., Gabriel, C.-E., and Childs, D. 2025. Chemical and Biological Oceanographic Conditions in the Labrador Sea from 2019 to 2023. Can. Tech. Rep. Fish. Aquat. Sci. 3696: vi + 29 p. [[English](https://doi.org/10.60825/hy8b-9e23)]
+
 1. Pestal, G.P., Carr-Harris, C., Cox-Rogers, S., English, K., Alexander, R., and the Skeena Nass Sockeye Technical Working Group. 2025. Sockeye Salmon (*Oncorhynchus nerka*) from the Skeena and Nass Basins, British Columbia: Population Structure and Spawner-Recruit Data. Can. Tech. Rep. Fish. Aquat. Sci. 3661: x + 182 p. [[English](https://doi.org/10.60825/zye0-7q50)]
 
 1. Pestal, G.P. and Carr-Harris, C. 2025. Biological Benchmarks and Building Blocks for Aggregatelevel Management Targets for Skeena and Nass Sockeye Salmon (*Oncorhynchus nerka*). DFO Can. Sci. Advis. Sec. Res. Doc. 2024/056. v + 300 p. [[English](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_056-eng.html)] [[French](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_056-fra.html)]
