@@ -1,3 +1,8 @@
+1. Clay, S., Ringuette, M., Devred, E., Azetsu-Scott, K., Wang, Z., Greenan, B., Gordon, C.,
+Gabriel, C.E., Childs, D., and Layton, C. 2026. Physical, Chemical, Biological, and Optical
+Oceanographic Conditions in the Labrador Sea in 2024. Can. Tech. Rep. Fish. Aquat. Sci.
+3752: vii + 58 p. https://doi.org/10.60825/327m-sm93
+
 1. Johnson, S.D.N., Cox, S.P., Cleary, J.S., Benson, A.J., Power, S.J.H., Rossi, S.P. 2025. Application of a new modelling framework for the assessment of Pacific Herring
 (*Clupea pallasii*) major stocks and implementation in the management strategy evaluation
 process. DFO Can. Sci. Advis. Sec. Res. Doc. In press.
