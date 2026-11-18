@@ -1,3 +1,7 @@
+1. Dinn, C., Paradis-Hautcoeur, J., Ricard, D., de Carufel, V. 2026. Sponges of the Gulf of
+St. Lawrence: Field and Laboratory Guide. Can. Manuscr. Rep. Fish. Aquat. Sci. 3330:
+vi + 125 p. https://doi.org/10.60825/bbrj-nt35
+
 1. Clay, S., Ringuette, M., Devred, E., Azetsu-Scott, K., Wang, Z., Greenan, B., Gordon, C., Gabriel,
 C., Childs, D., Layton, C., Han, G. 2026. Physical, Chemical, Biological, and Optical Oceanographic
 Conditions in the Labrador Sea in 2025. Can. Tech. Rep. Fish. Aquat. Sci. 3830: vi + 65 p.
